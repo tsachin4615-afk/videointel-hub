@@ -1,5 +1,959 @@
 [
   {
+    "timestamp": "2026-12-29T12:26:47.091427+00:00",
+    "total_new_videos": 583,
+    "active_channels_count": 52,
+    "channels": [
+      {
+        "channel_name": "BBC News",
+        "handle": "@BBCNews",
+        "video_count": 7,
+        "topics": [
+          "'Stop the war. The world needs peace,’ says Cristiano Ronaldo. #CristianoRonaldo #BBCNews",
+          "UK 'can't support' US strikes on Cuba, says foreign secretary | BBC News",
+          "Has the US broken international law by bombing Cuba? #BBCNews",
+          "Why Cubans could find it hard to get information after US strike in Havana. #BBCNews",
+          "They vanished with their newborn. What happened next shocked Britain | BBC News",
+          "Blasts heard in Havana as US strikes Cuba. #Cuba #Havana #BBCNews",
+          "How has Russia responded to the US strike on Cuba. #Cuba #Russia #BBCNews"
+        ]
+      },
+      {
+        "channel_name": "Al Jazeera English",
+        "handle": "@aljazeeraenglish",
+        "video_count": 5,
+        "topics": [
+          "Cristiano Ronaldo urges world leaders to 'stop the wars'",
+          "US claims to destroy Iranian sea drone amid Hormuz shipping incidents",
+          "Britain cannot support US strike on Cuba, Foreign Secretary says",
+          "Philippines urges Russia to repatriate Filipinos fighting in Ukraine",
+          "Cubans describe shrapnel falling on homes during US attack"
+        ]
+      },
+      {
+        "channel_name": "Reuters",
+        "handle": "@Reuters",
+        "video_count": 8,
+        "topics": [
+          "LIVE: Astronauts spacewalk outside the ISS",
+          "Experts question Trump's claims about Cuba's weapons",
+          "Havana residents recall night of US strikes",
+          "Putin expresses regret over Russian missile entering Finland",
+          "Eight shy of 1,000 goals, Ronaldo feels the pressure",
+          "House Democrats seek to block further military action in Cuba",
+          "LIVE: Crowds gather in Miami's Little Havana after US strikes on Cuba",
+          "LIVE: People in Mexico City protest US attacks on Cuba"
+        ]
+      },
+      {
+        "channel_name": "Associated Press",
+        "handle": "@AssociatedPress",
+        "video_count": 9,
+        "topics": [
+          "Wolves return to the outskirts of Rome after decades of absence",
+          "LIVE: UN Security Council meeting on US strikes in Cuba",
+          "AP reporters in Havana and Florida show the aftermath of US strikes on Cuba",
+          "LIVE: View from Havana after US launches strikes on Cuba",
+          "Hundreds of people in Miami celebrate after US strikes on Cuba",
+          "Why did the US strike a naval shipyard in Cuba?",
+          "Cuba's president says the country is not a threat to the US",
+          "Mexico rejects and opposes the US strikes on Cuba, Sheinbaum says",
+          "Timeline: A history of US-Cuba tensions from 1959 to Trump’s blockade"
+        ]
+      },
+      {
+        "channel_name": "DW News",
+        "handle": "@dwnews",
+        "video_count": 9,
+        "topics": [
+          "Deadly building collapse in Germany | DW News",
+          "Donald Trump praises 'precision strikes' against targets in Cuba | DW News",
+          "US strikes on Cuba: Reaction from Washington | DW News",
+          "US strikes on Cuba: Three things to know | DW News",
+          "Trump says Cuba strikes were 'complete success' | DW News",
+          "A troubled past: Cuba and the US | DW News",
+          "LIVE: Trump addresses Cuba attack as fears of escalation grow | DW News",
+          "LIVE: World condemns US strikes on Cuba | DW News",
+          "Witnesses to US attacks on Cuba describe 'sound of bombs' | DW News"
+        ]
+      },
+      {
+        "channel_name": "FRANCE 24 English",
+        "handle": "@France24_en",
+        "video_count": 12,
+        "topics": [
+          "US strikes Cuba: The most significant military escalation since the 1960s? • FRANCE 24 English",
+          "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+          "Turkey : Building collapses onto highway • FRANCE 24 English",
+          "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional • FRANCE 24",
+          "Is the US attack on Cuba legal? Trump faces mounting questions • FRANCE 24 English",
+          "Cuban diaspora in Miami celebrates US strikes on Havana • FRANCE 24 English",
+          "Thousands protest worldwide against US strikes on Cuba • FRANCE 24 English",
+          "Putin admits 'responsibility' for missile entering Finland • FRANCE 24 English",
+          "Breakdancing tries to find its place in Kinshasa • FRANCE 24 English",
+          "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress • FRANCE 24",
+          "US strikes on Cuba divide Latin America • FRANCE 24 English",
+          "'Nobody here surrenders': Cuban president reacts to US strikes • FRANCE 24 English"
+        ]
+      },
+      {
+        "channel_name": "Sky News",
+        "handle": "@SkyNews",
+        "video_count": 9,
+        "topics": [
+          "Live from Havana as world reacts to Trump's strikes on Cuba",
+          "'They'd rather us be at each other's throats': Wiki founder's warning",
+          "Iran war has cost UK motorists an additional £13bn in fuel",
+          "Trump warns he may go 'all the way' in Cuba after US strikes | Mornings",
+          "Miliband: UK 'can't support' US strikes in Cuba",
+          "The Wrap | Tuesday 29 December",
+          "Trump won't rule out more attacks as he defends US strike on Havana | The Wrap",
+          "Donald Trump launches strikes against Cuba",
+          "Trump doesn't rule out more attacks on Cuba"
+        ]
+      },
+      {
+        "channel_name": "euronews",
+        "handle": "@euronews",
+        "video_count": 8,
+        "topics": [
+          "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
+          "Latest news bulletin | December 29th, 2026 – Midday",
+          "Search continues for missing after building collapse in Germany leaves two dead",
+          "US bombing of Havana seen as Anaconda Plan to force Cuba into deal, analyst says",
+          "Russian strikes kill three in Ukraine's northeast as both sides reportedly prepare prisoner swap",
+          "No budget, no deal? Four scenarios for the EU budget as Europe heads into election season",
+          "Slovakia blocks EU27 statement calling for restraint in Cuba",
+          "Stubb: Finland to 'decide on further measures' after Putin call"
+        ]
+      },
+      {
+        "channel_name": "TRT World",
+        "handle": "@trtworld",
+        "video_count": 9,
+        "topics": [
+          "One on One with UN Secretary General Antonio Guterres",
+          "Palestinians on edge in Israel after wave of racist attacks",
+          "Sudan declares Ethiopia an 'aggressor state' over RSF support",
+          "Demonstrators take to the streets across the world to protest US strikes on Cuba",
+          "IN FACT: Cyprus: Guterres era",
+          "Protesters use heavy machinery to demolish Awami League headquarters in Dhaka",
+          "Spectacular lava fountains from Kilauea latest eruption",
+          "Protesters in Mexico march in solidarity with Cuba",
+          "Cars submerged as Passaic River overflows in New Jersey"
+        ]
+      },
+      {
+        "channel_name": "africanews",
+        "handle": "@africanews",
+        "video_count": 7,
+        "topics": [
+          "African Union condemns US military strikes on Cuba, calls for de-escalation",
+          "Syria and Egypt condemn regional tensions and Israeli violations",
+          "South Sudan: President Salva Kiir launches election campaign ahead of historic vote",
+          "CAF chief Motsepe to head inspection of 2027 AFCON hosts",
+          "Thousands of Arabs risk statelessness as they flee Niger ahead of deadline",
+          "'Nothing but tears': Family mourns woman killed in Cameroon concert stampede",
+          "Somalis fear impact of Trump's threat to block US money transfers to Somalia"
+        ]
+      },
+      {
+        "channel_name": "WION",
+        "handle": "@WION",
+        "video_count": 15,
+        "topics": [
+          "18 Killed By Gunmen in North Western Nigeria | WION News",
+          "Hasina Anguished Over Killings of Supporters | Protests Against U.S. Strikes on Cuba |WION Headlines",
+          "Why Does Pakistan Need War? M.J. Akbar on Islamabad's Strategy | Charla on WION",
+          "2026: Telangana Records 10.7% Growth, Outpacing India's Average | WION News",
+          "2026 FIDE World Rapid Championship: Pranav Dethrones Magnus Carlsen | WION News",
+          "Inside Lapland's Massive Snow-Clearing Operation | WION News",
+          "'King' Trailor Pulled Down From Production House's Youtube Account | WION News",
+          "Iranian Customers Face Banking Curbs in Pakistan | WION News",
+          "US Strikes on Cuba Face Public Backlash | WION News",
+          "Anthropic Accused of Spyware in Claude App | WION News",
+          "Syria, Lebanon Agree On Airport Contingency Plan | WION",
+          "Chinese Memory Chipmaker Removed From 1260H Military List | WION News",
+          "Indian Envoy Meets Bangladesh Minister | Protests Against U.S. Strikes on Cuba | WION Headlines",
+          "Iran Taunts Trump: 'Stronger Than Before' Nuclear Claim | US Needs 10 Years to Rearm | GRAVITAS",
+          "West Bengal Police Arrest Three Over Alleged Plot to Kill Sheikh Hasina | WION News"
+        ]
+      },
+      {
+        "channel_name": "Firstpost",
+        "handle": "@Firstpost",
+        "video_count": 14,
+        "topics": [
+          "11 Indian Banks Hit By Cyberattacks In December, Are Your Bank Accounts Safe? | Vantage",
+          "LIVE | 'Dangerous Escalation': Global Leaders Criticise Trump's Cuba Strikes | Firstpost Live",
+          "'Beg For Mercy F**s!': Bukele Unleashes Gun-Wielding Robo Dogs, Haiti Gangs Lose Strongholds | LIVE",
+          "LIVE: MEA Takes Question on Trump’s Cuba Strikes, Sheikh Hasina’s Return & Ukraine War",
+          "Cuban President Joins Protest Outside US Embassy to Condemn US Attack",
+          "Kashmir Battles 35-Year Record Snowfall! Tourists Stranded Amid Brutal Blizzards | Vantage",
+          "'Trump is a F**king Idiot': US Senator John Kennedy Corners Kash Patel on FBI 'Double Standards'",
+          "Iran Challenges US Air Power as Tankers Explode; Trump Says Iran in 'Final Period' | Firstpost Live",
+          "'You Think Elvis...' US Senators Square off with Jensen Huang; Watch the Top 5 Moments | 2026 RECAP",
+          "7300+ Violations in 18 Regions: Russia's Massive Two-Day Offensive on Ukraine | Firstpost Live | 4K",
+          "Iran’s Gulf War Indian Sailors in Peril! | Firstpost Live",
+          "Bomb Cyclone Slams US: 17 Million Under Flood Watch; 1700+ Flights Cancelled | Firstpost Live",
+          "Cuba Erupts! Havana Defies Trump Post US Bombing as Thousands Take to Streets | Firstpost LIVE",
+          "LIVE: ‘Attacks Must Cease’: India Reacts After Seafarer Killed in Strike in Hormuz | Firstpost Live"
+        ]
+      },
+      {
+        "channel_name": "CNA",
+        "handle": "@channelnewsasia",
+        "video_count": 8,
+        "topics": [
+          "Why Japan is keeping a close watch on Mt Fuji",
+          "Roxy Square incident: Man to be charged for allegedly shoving elderly man",
+          "Thai police shoot at tyres of fleeing car; 2 officers injured in crash",
+          "Goose meat from China back in Singapore after 22 years",
+          "Cuban ambassador to UN condemns US strike",
+          "We are not finished in Cuba, says Trump, alongside Rubio, Hegseth | Full news conference",
+          "Most foolish thing Cuba could do is retaliate: Trump",
+          "Trump says Cuba was ‘direct threat’ to US homeland"
+        ]
+      },
+      {
+        "channel_name": "NHK WORLD-JAPAN",
+        "handle": "@NHKWORLDJAPAN",
+        "video_count": 15,
+        "topics": [
+          "Advocate for Art of the Aged: Kushino Nobumasa - FRONTRUNNERS",
+          "Noh's Next Act - Japan in Focus",
+          "Hokkaido: Draft Horses and Trucks - A Cat's-Eye View of Japan",
+          "Heat Domes: What's Driving Extreme Temperatures? - IMPACTS: Climates Change the World",
+          "Cutting Tools: Sharp Edges Define All Facets of Life - Core Kyoto",
+          "The Ocean and the Lives Behind Every Bite - EKIBEN JAPAN",
+          "How Japanese Nuns Spice Up the Winter #NHKWORLDJAPAN",
+          "Blueberry - Trails to Oishii Tokyo",
+          "Supermoon shines on Christmas EveーNHK WORLD-JAPAN NEWS #shorts",
+          "The Latest Trends in Ekiben - Japan Railway Journal",
+          "Santa brings Christmas cheer to closing school in JapanーNHK WORLD-JAPAN NEWS #shorts",
+          "Tofu undergoes freeze-drying in Fukushima's winter windsーNHK WORLD-JAPAN NEWS #shorts",
+          "Japanese monkeys relax by a roaring fireーNHK WORLD-JAPAN NEWS #shorts",
+          "AKIKO YANO TRIO [2/2] - tiny desk concerts JAPAN",
+          "AKIKO YANO TRIO [1/2] - tiny desk concerts JAPAN"
+        ]
+      },
+      {
+        "channel_name": "South China Morning Post",
+        "handle": "@SouthChinaMorningPost",
+        "video_count": 10,
+        "topics": [
+          "1,000-metre snow slide in China draws record winter crowds",
+          "Hamilton tour cancelled in Hong Kong and mainland China",
+          "Cubans in Miami celebrate US strike on Cuba",
+          "Ex-PM Sheikh Hasina denied entry to Bangladesh",
+          "Kim opens North Korean ski resort as daughter hits the slopes",
+          "Car crashes into crowd in China’s Hangzhou",
+          "From political ‘bromance’ to scandal: 2026 in headlines",
+          "Trump: US carries out ‘precision strike’ against Cuba",
+          "AI terms named Chinese ‘words of the year’",
+          "China recovers final volume of 2,300-year-old text from US"
+        ]
+      },
+      {
+        "channel_name": "ABC News (Australia)",
+        "handle": "@abcnewsaustralia",
+        "video_count": 8,
+        "topics": [
+          "Cuba strikes part of 'legacy project' for Marco Rubio: expert | ABC NEWS",
+          "Global protests and jubilation in response to US strikes on Cuba | ABC NEWS",
+          "US conduct shows 'disturbing' indifference to international law: expert | ABC NEWS",
+          "Hobart AFL stadium contract online but blacked out | ABC NEWS",
+          "Cuba attack an example of Trump admin 'negotiating with bombs': John Lyons | ABC NEWS",
+          "Tribeca Loyal takes Line Honours glory in 2026 Sydney Hobart | ABC NEWS",
+          "Body found in search for missing AFL star Jarman Impey | ABC NEWS",
+          "Body found in Murray River during search for missing AFL star Jarman Impey | ABC NEWS"
+        ]
+      },
+      {
+        "channel_name": "CNN",
+        "handle": "@CNN",
+        "video_count": 9,
+        "topics": [
+          "Sanders says Trump’s action is ‘dangerous’ and gives ‘green light’ to others",
+          "Teen survives tree crashing into bedroom during deadly nor’easter",
+          "Cuban president denies holding talks with US after strikes",
+          "Fire and damage seen at Cuban military facility after US strikes",
+          "Bomb cyclone wreaks havoc in the Northeast",
+          "Jennifer Welch says the right tried to get her canceled",
+          "See the moment that US strikes Cuba in new video",
+          "Video shows moment of US strikes on Cuba",
+          "U.S. Launches Strikes on Cuba"
+        ]
+      },
+      {
+        "channel_name": "PBS NewsHour",
+        "handle": "@PBSNewsHour",
+        "video_count": 4,
+        "topics": [
+          "Trump defends Cuba strikes, but critics question evidence of weapons threat",
+          "Why analysts dispute Hegseth’s Iran victory claim",
+          "WATCH: UN chief António Guterres says U.S. attack on Cuba violates international law",
+          "Trump won’t say which countries gave Cuba weapons"
+        ]
+      },
+      {
+        "channel_name": "ABC News",
+        "handle": "@ABCNews",
+        "video_count": 8,
+        "topics": [
+          "LIVE: ABC News Live - Tuesday, December 29",
+          "Elizabeth Holmes' lawyers head to court over attempt to throw out conviction",
+          "Trump Admin Told Lawmakers Cuba Posed No Imminent Threat. What You Need To Know - December 2",
+          "Arrest in cold case killing of cheerleader",
+          "Nightline Full Broadcast — Monday, December 28, 2026",
+          "Trump sends a stern warning to Cuba after US airstrikes",
+          "U.S. lawmakers react to Cuba strikes",
+          "Powerful nor'easter forces 1,000+ flight cancellations"
+        ]
+      },
+      {
+        "channel_name": "NBC News",
+        "handle": "@NBCNews",
+        "video_count": 8,
+        "topics": [
+          "LIVE: NBC News NOW - Dec. 29",
+          "A train derailment shuts down a Texas highway",
+          "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths",
+          "Deadly landslides in Peru destroy part of a highway",
+          "Powerful nor’easter threatens year-end travel",
+          "Top Story with Tom Llamas - Dec. 28 | NBC News NOW",
+          "Tom Llamas reflects on Cuba’s latest chapter",
+          "Trump faces bipartisan backlash over strikes on Cuba"
+        ]
+      },
+      {
+        "channel_name": "CBC News",
+        "handle": "@CBCNews",
+        "video_count": 11,
+        "topics": [
+          "Fact check: Old video does not show U.S. strikes on Cuba",
+          "Cuba's president accuses U.S. of 'unjustified' attack",
+          "'Canada should be out front challenging U.S. aggression,' says former minister",
+          "Carney calls for de-escalation after U.S. strike on Cuba",
+          "Canada, Latin America react to U.S. strike on Cuba",
+          "Cuba severs diplomatic ties with U.S. after Trump's 'precision strike'",
+          "CUBA STRIKE | U.S. carries out 'precision strike' on island",
+          "Trump says Cuban retaliation would be met with force",
+          "Words of the year 2026: mogging, maxxing, slopaganda",
+          "Is AI ruining online dating? | The Current",
+          "The building where Canada began is now more accessible"
+        ]
+      },
+      {
+        "channel_name": "Bloomberg Television",
+        "handle": "@markets",
+        "video_count": 7,
+        "topics": [
+          "US Targets Cuban Drone and Missile Sites",
+          "Trump 'Not Afraid to Lead' on Cuba, Says Haley Stevens",
+          "Cuba Always Posed a National Security Threat, Gen. Wesley Clark Says",
+          "Bloomberg Surveillance 12/28/2026",
+          "Mexico Condemns US Attack on Cuba and Vows to Maintain Aid",
+          "Trump Calls Cuba Strikes a Success, Warns Against Retaliation",
+          "The Strategic Objectives of the US Airstrikes on Cuba"
+        ]
+      },
+      {
+        "channel_name": "Financial Times",
+        "handle": "@FinancialTimes",
+        "video_count": 14,
+        "topics": [
+          "Cuba denies possession of offensive weaponry to attack US territory | FT #shorts",
+          "Trump claims Cuba has ‘unbelievably sophisticated’ weapons | FT #shorts",
+          "Donald Trump has conducted military strikes on Cuba. Why now? | FT #shorts",
+          "The SpaceX moonshot | FT #shorts",
+          "The ultimate sour cocktail | FT #shorts",
+          "Where should investors put their money? | FT #shorts",
+          "Was George Peabody the real life Ebenezer Scrooge? | FT #shorts",
+          "Are young people’s financial desperation being exploited? | FT #shorts",
+          "The SpaceX moonshot | FT Film",
+          "Andreessen Horowitz invested in 'nudify' apps and sex chatbots | FT #shorts",
+          "The Unhedged 2026 year-end quiz | FT #shorts",
+          "Are we prepared for AI hacks? | FT #shorts",
+          "What exactly is happening in the UN? | FT #shorts",
+          "What’s in store for UK politics in 2027? | FT #shorts"
+        ]
+      },
+      {
+        "channel_name": "The Economist",
+        "handle": "@TheEconomist",
+        "video_count": 15,
+        "topics": [
+          "Why this is a dangerous moment for Cuba and Trump | The Economist",
+          "Five stories to watch in 2027 | The Economist",
+          "Why hangovers get worse as you get older | The Economist",
+          "AI in 2027: faster than anyone expects | The Economist",
+          "The moments that changed the world in 2026 | The Economist",
+          "Why are saunas booming? | The Economist",
+          "How has Vladimir Putin weaponised wine? | The Economist",
+          "The biggest dangers to the world economy in 2027",
+          "What could derail the global economy in 2027? | The Economist",
+          "Country of the year 2026: why we chose Hungary | The Economist",
+          "Why Hungary is The Economist's country of the year 2026",
+          "Can Barbie’s maker survive? | The Economist",
+          "Are scientists close to slowing the biological clock? | The Economist",
+          "Can this machine help you live longer?",
+          "Putin's war in Ukraine is wrecking Russia | The Economist"
+        ]
+      },
+      {
+        "channel_name": "TLDR News Global",
+        "handle": "@TLDRnewsGLOBAL",
+        "video_count": 15,
+        "topics": [
+          "Israel’s Protests Escalate: What Next?",
+          "How Iran’s ‘Axis of Resistance’ Fell Apart",
+          "Why Ethiopia and Sudan are Edging Towards War",
+          "Trump Vetoes the Epstein Files (and is then overruled): What Next?",
+          "Why Australia’s Populist Right Is on the Rise",
+          "Could Israel Be Headed for Civil War?",
+          "Why Violence Erupted in Indonesian Papua",
+          "Why America’s Two-Party System Is So Hard to Break",
+          "Canada’s New ‘North Star’ Foreign Policy Explained",
+          "Why the US Trade Deficit is Exploding",
+          "We Need to Talk About the UAE",
+          "Is North Korea’s Economy Actually Booming?",
+          "Why the Yen is Crashing (Again)",
+          "Israel’s (Likely) New Government Explained",
+          "Why Trump’s Approval Keeps on Dropping"
+        ]
+      },
+      {
+        "channel_name": "TLDR News EU",
+        "handle": "@TLDRnewsEU",
+        "video_count": 15,
+        "topics": [
+          "Why Ukraine Had a Surprisingly Good 2026",
+          "The EU’s Plan to Europeanise Netflix",
+          "America Blames Russia for Serbia’s Explosion: What Next?",
+          "How Sweden Became a Pop Powerhouse",
+          "Can Israel’s New Government Reset Ties with the EU?",
+          "The EU Moves Towards a Digital Euro: What Next?",
+          "America is Becoming More Unequal, But Europe Isn't: Why?",
+          "Russian Bond Yields Surge: So What?",
+          "Lisnard Surges in the Polls: Could He Actually Fix France?",
+          "The EU’s New Anti-Coercion Toolbox Explained",
+          "Why Le Pen and Weidel are Already Arguing",
+          "What Now for the European Left?",
+          "Why Spain’s Election Might Reignite Separatism",
+          "Why Europe’s EU Inc Ambitions are Falling Apart",
+          "Why the Dutch Left is On the Rise"
+        ]
+      },
+      {
+        "channel_name": "DEF Tallks  by Aadi",
+        "handle": "@deftalksbyaadi",
+        "video_count": 12,
+        "topics": [
+          "Why Indian Intelligence Rocks? NIA ED R&AW & IB , Modi Govt CrackDown, National Security I Aadi",
+          "What is India's HIDDEN GAME in Bangladesh? Sheikh Hasina Return, Trump Hits Cuba I Col Ajay Raina",
+          "Why Sindh Is Turning Against Asim Munir? Bilawal & President Zardari Revolt I Aadi",
+          "Why Bangladesh BLOCKED Sheikh Hasina? What Next? US HITS CUBA, Trump's New Gamble I Aadi",
+          "Sheikh Hasina Returns! Bangladesh HIGH ALERT Awami League BNP & Jamat, B'desh Army I Aadi",
+          "Modi's Chanakya Niti! What Really Happened to the Cockroach Janta Party? AADI",
+          "Why Bangladesh is Scared of Sheikh Hasina? Bangladesh Army HIGH ALERT, India's Game I Maj Samar Toor",
+          "The End of Mahadev App? India’s MASSIVE Win Against the Betting Syndicate I Aadi",
+          "Can Rahul & Akhilesh Stop Yogi Adityanath & BJP's 300 Seat Target? Dhirendra Pundhir, Eklavya Singh",
+          "SRK's KING Film Controversy: Advocate Vineet Jindal Reveals the Truth Behind the Scenes I Aadi",
+          "Will Sheikh Hasina Return? Bangladesh Lockdown Begins, What Next? I Aadi Pathikrit Show",
+          "Maldives' SELF GOAL! Christmas Controversy Forces Government Clarification I Aadi"
+        ]
+      },
+      {
+        "channel_name": "India Decoded by Anirudh",
+        "handle": "@IndiaDecodedAA",
+        "video_count": 15,
+        "topics": [
+          "Assam, Tripura Hit Energy Jackpot. 1st Time, ONGC Discovers Assam’s Hidden Crude Oil & Tripura’s Gas",
+          "Huge! India Unveils Most Powerful 64 Qubit Quantum Chip: KAVERI. India’s 1st Quantum Chip Factory",
+          "BRO Sets 2 World Records: World's Largest 3D-Printed Building & High-Altitude Oxygen Café in Ladakh",
+          "India Challenges Gulf Oil Giants. Demands New Oil Deal Rules! Saudi, UAE Panic.",
+          "Huge. Manipur Fences 100 km of Myanmar Border in 18 Months. Free Movement Regime Ends",
+          "India Unveils 10-Qubit Quantum Chip! Why Does Something So Tiny Need a Giant Fridge?",
+          "India Snubs US Market! Seafood Exports Hit Record ₹74000 Crores. Shrimp Exports Boom!",
+          "Huge Breakthrough. DRDO to Now Build Missiles using 3D Printing.",
+          "India Shocks Everyone! Semiconductor Exports Rise 7 Times to $1 Billion! China Importing from India.",
+          "Huge Turnaround For West Bengal. Finally! After 18 Singur to become Mega Industrial Hub! JSW",
+          "India Cracks Jet Engine Code! MIDHANI Develops NICKEL SUPERALLOYS for Jet Engines.",
+          "India Ends Chinese Sabotage! Unveils Its Largest Ever TBM! BEML Finally Sets Up 1st TBM Factory",
+          "MP's Engineering Marvel: 12 km Tunnel Links Narmada and Son Basins Using Only Gravity",
+          "No Time Wasted. India to Build Jet Engines. DRDO Orders 11 Machines to Test JET ENGINE METALS!",
+          "Historic! India Builds TINIEST LED Semiconductor CHIP. Just 0.98 sq mm. Smaller than Sesame Seed"
+        ]
+      },
+      {
+        "channel_name": "World Affairs by Unacademy",
+        "handle": "@WorldAffairsUnacademy",
+        "video_count": 15,
+        "topics": [
+          "FORGET INDIA! Taliban Vows Revenge On Pakistan After Deadly Airstrike: 3 Ways To Hit Back | Kinjal",
+          "SHEIKH HASINA REACHES BANGLADESH BORDER! Tarique Rahman's Government on Alert | Aditya Pratap",
+          "KIDS BOMBED AT 2 AM! Pakistan Strikes Afghan Homes, 12 Killed: Where Is The Outrage? | Kinjal",
+          "RUSSIAN MISSILE IN FINLAND! NATO on Alert After Airspace Violation | Aditya Pratap",
+          "BANGLADESH POLITICAL SHOWDOWN! Hasina's Return Challenge & Tarique Rahman's Power Show",
+          "MALDIVES BANS CHRISTMAS! Muizzu's New Crackdown on Tourists & Resorts | Aditya Pratap",
+          "PAK PM ADMITS DEFEAT! \"We Just Kept Watching\" As India's Economy Grew 10X Bigger | Kinjal",
+          "BENGALURU SHAKES WASHINGTON! Why Trump Targets India's GCC Jobs Days After the Trade Deal | Kinjal",
+          "SHEIKH HASINA'S DEC 26 RETURN! Awami League Mobilises, Bangladesh on Edge | Aditya Pratap",
+          "ISI CAUGHT HIDING ISIS! Taliban Bombs Secret Base in Pakistan, Munir's Double Game Exposed | Kinjal",
+          "TARIQUE RAHMAN'S BIG U-TURN! Boycotted India for China, Now Sends Delhi Visit Proposals | Kinjal",
+          "SHEIKH HASINA TO RETURN? Bangladesh's Political Crisis & Tarique Rahman's Dilemma | Aditya",
+          "TURKEY'S CALIPHATE PLAN IN INDIA! Yogi's UP ATS hunts pro-Erdogan tycoon in Khilafat case | Kinjal",
+          "TALIBAN VOWS REVENGE! Pakistan Bombs Afghanistan, Shehbaz Admits India Far Ahead, 10X GDP | Kinjal",
+          "INDIA DESTROYED IT, PAKISTAN IS REBUILDING IT! LeT's Muridke Base Exposed | By Aditya Pratap"
+        ]
+      },
+      {
+        "channel_name": "StudyIQ IAS",
+        "handle": "@StudyIQEducationLtd",
+        "video_count": 9,
+        "topics": [
+          "\"Bangladesh Is Already Pak\" Warning for India | Ankit Agrawal Study IQ",
+          "How to Handle Failure in UPSC Preparation? | Learn to Bounce Back | StudyIQ IAS",
+          "Free Resolution Kit + Flat 65% OFF on UPSC Courses! New Year Sale #shorts #UPSC #IAS",
+          "How to Write Perfect Answers in UPSC Mains? | Answer Writing Strategy | StudyIQ IAS",
+          "Free Zoom Session: Maths Optional Scoring Strategy | Ankit Tiwari Sir | StudyIQ IAS | 30 Dec, 4 PM",
+          "The Indian Express Newspaper Analysis | 29 December 2026 | UPSC Current Affairs |PIB |StudyIQ",
+          "How AI Is Changing Elections & Society | StudyIQ IAS",
+          "The Hindu newspaper Analysis | 29 Dec 2026 | UPSC Current Affairs | PIB & Editorial | StudyIQ",
+          "UPSC Prelims 2027 | Polity Smart Revision | Fundamental Rights Explained | StudyIQ IAS"
+        ]
+      },
+      {
+        "channel_name": "Coffee With Sumeet Jain",
+        "handle": "@coffeewithsumeetjain",
+        "video_count": 11,
+        "topics": [
+          "MODI के 3 BILLS ने CONGRESS के पूरे ECO-SYSTEM को खत्म कर डाला | CWSJ-4009 | Sumeet Jain",
+          "MODI का $100B TECH BET! क्या INDIA अब USA और CHINA को टक्कर देगा या फिर चूकेगा? | CWSJ-4006 | Sumeet",
+          "MODI vs RAHUL: INDIA Alliance से बाहर, अब अकेले BJP से लड़ेंगे? | CWSJ-4005 | Awanish JI",
+          "MODI STARTS BANGLADESH 2.0, HASINA Reaches Kolkata Border #sheikhhasina #bangladesh #modi",
+          "Sheikh Hasina Reaches Kolkata Airport, Why MODI Picked Dec 28? | CWSJ-4004 | Sumeet Jain",
+          "45% GOLD SOLD, Is GOLD CRASHING? #worldeconomy  #sumeetjain #gold #dedollarization #indianeconomy",
+          "45% GOLD SOLD - Is GOLD CRASHING? | CWSJ-4003 | Sumeet Jain",
+          "LOCKDOWNS COMING? COVID-26 STARTS In CHINA! #china #covid19 #chinavirus #geopolitics #sumeetjain",
+          "COVID-26 STARTS In CHINA, Its Even Worse Than Before | CWSJ-4002 | Sumeet Jain",
+          "\"WEST IS BROKE & SELLING INDIA\" Big GIANTS using India as ATM | CWSJ-4001 | Sumeet Jain",
+          "WHY GOVT SELLING BRO? जिसने वादा पूरा किया उसे बेच रही GOVT! #indiachina  #borderroadsorganisation"
+        ]
+      },
+      {
+        "channel_name": "India Global Review",
+        "handle": "@IndiaGlobalReview",
+        "video_count": 8,
+        "topics": [
+          "NASA Astronauts Wrap Up Key ISS Spacewalk | IGR",
+          "Cuba Refuses To Back Down: Is Trump Preparing Another Attack? | IGR",
+          "Trump LIVE: Bill Signing Ceremony Amid U.S. Strikes on Cuba | IGR",
+          "LIVE | U.S. Attacks Cuba: Could This Escalate Into a Wider War? | IGR",
+          "Giant Whale Shark Carcass Washes Ashore In India's Puri | IGR",
+          "Trump Warns Cuba of Devastating Retaliation. Will Havana Strike Back? | IGR",
+          "LIVE | Hasina Turned Back at Border, Vows To Try Again | Bangladesh | IGR",
+          "The Weirdest AI Events of 2026: Robots, Digital Weddings and More | IGR"
+        ]
+      },
+      {
+        "channel_name": "Times Axis",
+        "handle": "@TimesAxis",
+        "video_count": 13,
+        "topics": [
+          "LIVE: India Hits Back At Dhaka Over Hasina Row, Warns Of Cuba Strike Fallout, Condemns Hormuz Attack",
+          "The Changing American Dream: Why Indian Techies Are Taking A Fresh Look At India",
+          "Hasina Returns LIVE: Massive Bangladesh Army Deployment At Benapole Border | Awami Leaders Arrive",
+          "'Consequences Beyond Cuba': Putin, Khamenei, Xi Hammer 'Peacemaker' Trump After U.S. Sparks New War",
+          "'Hasina's Choice': India's Blunt Message To Dhaka As Tarique Rehman Blames Delhi I Bangladesh Chaos",
+          "Hasina's Dramatic Border U-turn: Dhaka Blocks Entry, Awami Supremo Vows Comeback | Ground Report",
+          "Trump's 'WhatsApp' Message To Iran: No Middlemen! 'Peacemaker' Pakistan Left Out In The Cold",
+          "From Iran to India: The Pakistan Connection In An Alleged Terror Plot",
+          "'Insecure, India Hater' Asim Munir: Will Pakistan Press Nuke Button? Ex-R&AW Rana Banerji Reveals",
+          "Gherkins, Doormats & Footballs: Can The EU Deal Give India's Exporters An Edge?",
+          "From Tejas Setback To Pilotless Fighter: DRDO's Dry Kaveri Engine Eyes A New Role In IAF",
+          "Erdogan's $2.5 Billion S-400 Gamble Backfires As Indonesia Denies Deal, Turkey's F-35 Dream Stalls",
+          "Hasina's Return Countdown: India-Bangladesh Border Turns Fortress, BNP-Awami Spar, Lockdown In Dhaka"
+        ]
+      },
+      {
+        "channel_name": "Let's Crack UPSC CSE",
+        "handle": "@LetsCrackUPSCCSE",
+        "video_count": 13,
+        "topics": [
+          "Daily Current Affairs for UPSC | 28 DEC | PIB, The Hindu & Indian Express | PYQs+MCQs",
+          "Indian Banks Under Cyber Attack! ₹3.64 Crore Jio Finance Fraud, 11 Banks Hit & RBI New Rules",
+          "Pakistan's New Hangor Submarine vs India's HEAUV Drone | Who Controls the Arabian Sea?",
+          "PIPE & CISTERN for UPSC CSAT 🔥 | Short Tricks, Concepts & PYQ Questions | Parvej Alam",
+          "INDIA BUYS CHEAP RUSSIAN OIL! WHO GETS THE PROFIT?",
+          "Nayara Cuts Petrol by ₹5, Diesel by ₹3: Is Russian Oil Behind India’s Big Fuel Price Relief?",
+          "Daily Current Affairs for UPSC | 25 DEC | PIB, The Hindu & Indian Express | PYQs+MCQs",
+          "Why did you rank IFS at 21st Preference?",
+          "Daily Current Affairs for UPSC | 24 DEC | PIB, The Hindu & Indian Express | PYQs+MCQs",
+          "India’s Oil Strategy Shocks Russia! Saudi Crude Discounts Rise as Russian Oil Imports Decline | SEO",
+          "India’s First 10-Qubit Quantum Processor! Quantum Exports Surge as US & Europe Drive Demand",
+          "Akash Dhull  Biggest accountant of india",
+          "Daily Current Affairs for UPSC | 23 DEC | PIB, The Hindu & Indian Express | PYQs+MCQs"
+        ]
+      },
+      {
+        "channel_name": "Adda247 Bankers ",
+        "handle": "@bankers-adda",
+        "video_count": 11,
+        "topics": [
+          "Weak Calculation in Bank Exams? #shortsfeed #bankexams",
+          "Learn Reverse Alphabet Approach | By Sona Mam",
+          "Bank Exams 2027 | Bank Exam Quants Calculation Techniques | All Types in One Video 🔥",
+          "The Hindu Editorial Analysis | 29 Dec Editorial Analysis | English Vocabulary, Grammar & Skimming",
+          "Weekly Current Affairs 2026 | 20 - 28 DEC Current Affairs 2026 | Bank Exams Current Affairs",
+          "Bank Exams 2027 | Basics of Inequalities | Bank Exams Reasoning Inequalities | By Sona Sharma",
+          "The Hindu Editorial Analysis | 28 Dec Editorial Analysis | English Vocabulary, Grammar & Skimming",
+          "Smart Yearbook 2026 | Complete 1 Year Current Affairs Revision + Free PDF | By Vaibhav Sir",
+          "IBPS CLERK MAINS 2026 | QUANTS MEMORY BASED PAPER ✅ #shortsfeed",
+          "January 2027 Exam? Cover  1 Year Current Affairs + Free PDF! #shortsfeed",
+          "JK Bank PO Prelims Exam Postponed 😱 #shortsfeed"
+        ]
+      },
+      {
+        "channel_name": "Parcham Classes",
+        "handle": "@ParchamClasses",
+        "video_count": 9,
+        "topics": [
+          "Weekly Banking Current Affairs | December Week 4 | Parcham Classes",
+          "GI Tags 2026 with Memory Tricks | Important GI Tags for SSC, UPSC & Railway Exams #Shorts",
+          "Daily Current Affairs MCQs | 27-28 December 2026 | Current Affairs Today | #Shorts",
+          "27-28 December Current Affairs 2026 | Daily Current Affairs | Current Affairs Today",
+          "Adjective and Adverb Marathon | SSC English Grammar One Shot with PYQs",
+          "Top Headlines of the Week | Weekly Current Affairs 2026 | SSC, UPSC, Banking & PSC",
+          "Weekly Current Affairs 2026 | December 2026 Week 4 | Parcham Classes Current Affairs",
+          "GI Tags 2026 With Memory Tricks | Static GK for SSC , Railway & State PSC",
+          "Daily Current Affairs MCQs | 26 December 2026 | Current Affairs Today | #Shorts"
+        ]
+      },
+      {
+        "channel_name": "AffairsCloud",
+        "handle": "@AffairsCloud-Com",
+        "video_count": 8,
+        "topics": [
+          "IBPS Clerk Mains Exam 2026 Analysis | GA Questions asked in IBPS Clerk Mains 2026 | IBPS Clerk",
+          "Model BIT 4.0 Explained in 60 Seconds 💼 #Shorts",
+          "India to Host the WTTC Global Summit 2027 in New Delhi ✈️ #Shorts",
+          "29 December Current Affairs 2026 | Hindi | Daily Current Affairs | Current Affairs Today",
+          "Weekly Banking Awareness | December 2026 - 4th Week | Current Affairs | RBI Grade B | Bank PO Exams",
+          "Current Affairs Weekly | 17 - 23 December 2026 | English | Current Affairs | AffairsCloud",
+          "Expected Banking & Finance CA: SEBI - RBI News for IBPS Clerk, RRB PO, RRB Assistant 2026",
+          "UK Gives $100 Million to Help Indian Women Own Homes 🏠 #Shorts"
+        ]
+      },
+      {
+        "channel_name": "Alpha Defense - Hindi",
+        "handle": "@AlphaDefenseHindi",
+        "video_count": 15,
+        "topics": [
+          "Biggest Ever Cyber Attack on India (In Peace Time) : Attention Defence",
+          "Operation Sindoor : Court Martial : Bail Refused IAF Squadron Leader",
+          "The Rafale \"Poison Chalice\"",
+          "India's Fighter Delivery Gap",
+          "If Not Rafale, Then What?",
+          "Mirage 2000 Torch Story",
+          "Is India Married to the Rafale?",
+          "Is Rafale India's Last Imported Fighter?",
+          "Is Precise Mass the Future of War?",
+          "Why Su-30 Availability Is a Problem",
+          "Rafale Source Code: Three Options for Astra",
+          "Decoding IAF's Challenges with Group Captain Ahlawat | ADN Podcast",
+          "Tejas Mk2 160-180 Jets: What the IAF Has Really Committed ?",
+          "First Step toward IAF’s AMRITKAAL",
+          "Tejas MK1A : Concession & Compromise"
+        ]
+      },
+      {
+        "channel_name": "Defence Decode",
+        "handle": "@defencedecodeOfficial",
+        "video_count": 15,
+        "topics": [
+          "BFL + DATA Pattern + BEML = AMCA  | First Flight possibilities",
+          "ROLLS ROYCE- RELIANCE 120 KN AMCA engine; Reality or Sham?",
+          "KUSHA 150 km Range Interceptor TESTED",
+          "700 ASTRA MK-II for IAF and eminent Pralay export",
+          "2300 MPATGM, 3000 VSHORAD along with APS and HAPS cleared by DAC",
+          "AMCA mk1 Engine Deal stuck | future and Current options for ADA",
+          "UAE to get BrahMos and Akashteer | Impact on Strait of Hormuz",
+          "Kolkata Class destroyers High DEW capability | New indigenous  Marine Gas turbine Generators",
+          "LRLACM tested in Final Configuration | Deep strike beyond LAC",
+          "India's ICBM destroyers | How effective against Modern MARVs?",
+          "DRDO RPSA under fabrication, configuration sealed | Role and Importance of Pack hunt",
+          "5000km IRBM interceptor tested | NASM MR test",
+          "AMCA Full Scale Engineering Model Tested for RCS validation",
+          "4th S-400 SQDN deployed | Su-30MKI to get anti china sensor",
+          "Rudram-II Flight Tested | 300km + Target pin point Hit"
+        ]
+      },
+      {
+        "channel_name": "Gareeb Scientist",
+        "handle": "@GareebScientist",
+        "video_count": 15,
+        "topics": [
+          "ISRO Finally Revealed Gaganyaan. Look Closer.",
+          "Indian Scientists Did 34 INSANE Things in 2026. You Know 2.",
+          "Did America really switch off GPS for India in Kargil? NavICs truth #ISRO #Kargil #NavIC #IndianArmy",
+          "ISRO's NavIC is Overrated (and the Kargil Story is Fake)",
+          "ISRO NavIC Launch Watch Along ft. @AlphaDefense  ( Night Launch )",
+          "ISRO GSLV NIGHT Launch - LIVE Watch Along - GSLV-F17/EOS-05",
+          "Skyroot Vikram 1 - LIVE Watch Along",
+          "I Saw India's 1st Private Rocket! | SKYROOT Vikram-1 Factory Tour | 4K",
+          "Inside Ola’s Cell Factory: I Spoke to Their Engineers",
+          "ISRO's PSLV Fails with SPY Satellite | Sabotage? Impact? Future? C62 /-EOS-N1",
+          "Can This Indian 3D Printer Beat China’s Best?",
+          "ISRO Launches a 6 tonne Private Satellites | LVM3 M6 BlueBird | LIVE With ANIMATIONS",
+          "ISRO's Brutal 'No-GPS' Drone Challenge: Why Everyone Failed",
+          "40x Zoom by Day, Thermal by Night: India's New Drone Camera",
+          "DRONE MOTORS Now Made In India | Factory Tour"
+        ]
+      },
+      {
+        "channel_name": "NEXT IAS",
+        "handle": "@NEXTIAS",
+        "video_count": 11,
+        "topics": [
+          "Why Did the US Attack Cuba? | US-Cuba Conflict Explained | International Relations | UPSC | NEXT IAS",
+          "CA-VA Prelims Module 2027 | Current Affairs Preparation | UPSC | NEXT IAS",
+          "Gaganyaan-1 Passes Critical Tests | ISRO's Human Spaceflight Mission | UPSC | NEXT IAS",
+          "Consistency Builds Stronger Retention! | The Secret to Effective UPSC Preparation | NEXT IAS",
+          "Sheikh Hasina's Failed Return: India-Bangladesh Relations Explained | UPSC | NEXT IAS",
+          "UPSC Prelims 2027 Current Affairs Course | CAVA Module by NEXT IAS | NEXT IAS",
+          "How to Start UPSC Preparation? | Tips from UPSC AIR 159 Vikas Singh Pawar | UPSC | NEXT IAS",
+          "India-US Trade Deal: Understanding the Asymmetry | 17% Tariff vs MFN Benefits | NEXT IAS",
+          "154 Bills in One Day! | Private Members’ Bills Explained | UPSC Current Affairs | NEXT IAS",
+          "AI in Indian Judiciary: Can AI Reduce Judicial Pendency? | UPSC | NEXT IAS",
+          "Mughal Road Blocked After Heavy Snowfall | 73 Evacuated, 15 Tourists Rescued in J&K | NEXT IAS"
+        ]
+      },
+      {
+        "channel_name": "Drishti IAS : English",
+        "handle": "@DrishtiIASEnglish",
+        "video_count": 13,
+        "topics": [
+          "New NCERT | Geography Class 11 | Chapter 4 | Distribution of Oceans and Continents | Drishti IAS",
+          "Climate Change Performance Index | Current Affairs 2026 | UPSC | Drishti IAS English | #shorts #ccpi",
+          "7th National Water Awards | UPSC #shorts #CurrentAffairs #WaterConservation #awards #up#uttarpradesh",
+          "Major Operations 2026 | Important Military Operations | UPSC Prelims 2027 | Drishti IAS English",
+          "Drishti IAS New Year Sale | Up to 60% OFF on UPSC Courses, Test Series & Books | #shorts #UPSC2027",
+          "The Hindu Analysis & PIB | 28 DECEMBER 2026 | Current Affairs | UPSC | Drishti IAS English",
+          "PIB Weekly Analysis for UPSC | Important PIB Topics | Current Affairs | Drishti IAS English",
+          "How to Prepare Indian Economy? | UPSC 2028 Complete Economy Strategy | Drishti IAS English",
+          "UPSC PYQ Simplified | Flag Code of India Explained | Polity | Drishti IAS English | #shorts",
+          "UPSC PYQ Simplified | Eighth Schedule of Indian Constitution | Polity | Drishti IAS English",
+          "The Hindu Analysis & PIB | 30 DECEMBER 2026 | Current Affairs | UPSC | Drishti IAS English",
+          "Cyberattacks on Indian Banks Explained | AI-Driven Cyberattacks | UPSC | Drishti IAS English",
+          "Complete Environment & Ecology Current Affairs | Yearly Current Affairs 2026 | Drishti IAS English"
+        ]
+      },
+      {
+        "channel_name": "Sleepy Classes IAS",
+        "handle": "@SleepyClassesIAS",
+        "video_count": 12,
+        "topics": [
+          "Can you solve this UPSC Trap?",
+          "Tar-Ball Management Rules 2026 | Oil Spill & Marine Pollution | UPSC Environment | A-Z Series",
+          "Sauj Jheel | India's 103rd Ramsar Site | Uttar Pradesh Wetlands | UPSC Environment | A-Z Series",
+          "Glaw Lake | Arunachal Pradesh's First Ramsar Site | UPSC Environment & Ecology | A-Z Series",
+          "How to Prepare Current Affairs for UPSC Prelims? | 3000 PYQs Analysed | Current Affairs Strategy",
+          "FAO Agricola Medal Awarded to PM Modi | UPSC International Organisations | A-Z Series",
+          "Embryo Scoring & Base Editing Explained | Designer Babies | UPSC Science and Technology",
+          "UNESCO World Heritage in Danger List | 6 New Sites Added | UPSC Art and Culture | A-Z Series",
+          "Gegeneophis Chandgadi | New Amphibian Species in Western Ghats | UPSC Environment | A-Z Series",
+          "US Attacks Cuba, Taiwan Chip War & World War 3 Risk | UPSC International Relations",
+          "Brain-Computer Interface (BCI) Technology for UPSC Prelims | Neuralink | A-Z Series",
+          "Achanakmar Tiger Reserve for UPSC Prelims| Black Panther Sighting | A-Z Series"
+        ]
+      },
+      {
+        "channel_name": "Amit Sengupta",
+        "handle": "@amitsengupta01",
+        "video_count": 15,
+        "topics": [
+          "Trump meets Israel's new Prime Minister Gadi Eisenkot | Geopolitical Analysis",
+          "What is Reverse Repo Rate | Monetary Policy, Macroeconomics",
+          "INDIA US Trade Deal - Could India Have Negotiated a Better Trade Deal",
+          "INDIA US Trade Deal - Is this a good deal for India? #news  #economy",
+          "India's Trade Dilemma - Open Markets vs Protecting Domestic Producers",
+          "India US Trade Deal - How Did We Reach 17%",
+          "INDIA US TRADE DEAL - Where Do US-India Relations Stand Today?",
+          "India Signs Trade Deals, But Why Is Nifty Falling? Macroeconomics Explained",
+          "India US Trade Deal Explained | 17% tariff a win or loss | In-depth Analysis",
+          "RBI hiked Repo Rate 50 Basis Points | What is Repo Rate | Monetary Policy, Macroeconomics",
+          "What is NEW START Treaty | Strategic Arms Reduction Treaty",
+          "Why China Doesn't Want to Join Trump's STAR Treaty?",
+          "Is America Playing Two Games With China",
+          "Trump, Putin & Xi - The 3 Men Shaping the World, G3",
+          "Trump, Xi, Putin Trilateral talks in Shenzhen, China | Geopolitical Analysis"
+        ]
+      },
+      {
+        "channel_name": "THE CHANAKYA DIALOGUES HINDI",
+        "handle": "@TheChanakyaDialoguesHindi",
+        "video_count": 9,
+        "topics": [
+          "US Strikes Cuba! Major Gaurav Arya explains Reason Behind Trump's Attack | The Chanakya Dialogues |",
+          "Hasina Blocked at Border, Why is Dhaka Refusing Her Entry? |The Chanakya Dialogues Major Gaurav Arya",
+          "Sheikh Hasina Defies Death! Musharraf Fled in Fear | The Chanakya Dialogues Major Gaurav Arya |",
+          "Pakistani Mindset | Major Gaurav Arya | The Chanakya Dialogues",
+          "Pakistan Takes Care of the ISI | Major Gaurav Arya | The Chanakya Dialogues",
+          "Afghanistan Takes Revenge | Major Gaurav Arya | The Chanakya Dialogues",
+          "Pakistan’s Army Behind Attacks Inside Pakistan? | Major Gaurav Arya | The Chanakya Dialogues",
+          "Pakistan’s Defence Minister Khawaja Asif EXPOSED! | Major Gaurav Arya | The Chanakya Dialogues",
+          "Why Has Mohsin Naqvi Not Visited Khyber Pakhtunkhwa and Balochistan? | Major Gaurav Arya"
+        ]
+      },
+      {
+        "channel_name": "StratNewsGlobal",
+        "handle": "@StratNewsGlobal",
+        "video_count": 15,
+        "topics": [
+          "100K+ Views | India’s Premier Jungle & Urban Warfare School: CIJWS Vairengte Warriors Ep IV Promo",
+          "India Must Reboot Its Foreign Policy in 2027: Mohan Kumar || The Gist",
+          "Year 2026 Witnessed Return To Hard Power: Mohan Kumar || The Gist",
+          "StratNewsGlobal 2026 | A Year Of Insight, Analysis And Conversations",
+          "UN without a Chief: Catherine Pollard appointed caretaker leader | #shorts #unitednations #UN",
+          "US and China hit pause on Trade War but AI chips remain a flashpoint | #shorts #uschina #tradewar",
+          "\"The biggest problem isn't China, it's the Fed\" Trump is furious with Kevin Warsh | #shorts #trump",
+          "Trump calls Taiwan chips 'Made in China': Is US policy shifting? | #shorts #trump #china #taiwan",
+          "Watch: Stunning Visuals of 2026's Last Supermoon | #shorts #supermoon #fullmoon #moon",
+          "When AI Agents Got Married, Created a 'Daughter' and Discussed Evading Humans",
+          "Can India and Israel Win Dhaka's Trust?",
+          "OpenAI Gave Its AI Agents Work. They Organised a Wedding Instead | #shorts #technology #openai",
+          "JD Vance's Maths Goes Viral: One Step Forward, Four Steps Back? | #shorts #memes",
+          "Trump's Red Cross Property Deal: A Quarter of the Value, Zero Consultation? | #shorts #trump",
+          "Trump's First Meeting With PM Gadi Eisenkot: No Immediate Strikes on Iran | #shorts #usa #israel"
+        ]
+      },
+      {
+        "channel_name": "Third Eye",
+        "handle": "@ThirdEyekannada",
+        "video_count": 14,
+        "topics": [
+          "ಜಮ್ಮು ಕಾಶ್ಮೀರದಲ್ಲಿ ಇದೇನಾಗ್ತಿದೆ?- ಭೀಕರ, ಹಿಮಪಾತ ಹಿಮಕುಸಿತ- KASHMIR SNOW DISASTER! Record Snowfall",
+          "ಮುಂಜಾನೆ 3, ಆಕಾಶದಿಂದ ಬಾಂಬ್ ಮಳೆ!- ಅಮೇರಿಕಾ ಮತ್ತೊಂದು ಭೀಕರ ದಾಳಿ- US attack On cuba Explained",
+          "ಗಡಿಯಲ್ಲಿ ದೊಡ್ಡ ಹೈಡ್ರಾಮಾ- ಮಾಜಿ ಪ್ರಧಾನಿ ಮೇಲೆ ಕಲ್ಲು ತೂರಾಟ- Sheikh Hasina Stopped at Bangladesh Border!",
+          "\"ಯಾವ ಕ್ಷಣದಲ್ಲಾದ್ರೂ ಸಾವು ಬರುತ್ತೆ\"ಅಮೇರಿಕಾಗೆ ಅಕ್ರಮ ವಲಸೆ ಹೇಗೆ?- The Dangerous Donkey Route to America!",
+          "ರಾಜ್ಯದಲ್ಲಿ ವಿರಾಟ್ ಕೋಹ್ಲಿಗೆ ಆಗಿದ್ದೇನು?- ರಾಷ್ಟ್ರಮಟ್ಟದಲ್ಲಿ ವಿಡಿಯೋ ವೈರಲ್- Kohli's Kabini Visit",
+          "ಅಬ್ಬಬ್ಬಾ.. ಭಯಾನಕ 2027- ವಿಚಿತ್ರ, ವಿಭಿನ್ನ ವರ್ಷಕ್ಕೆ ರೆಡಿಯಾಗಿ- 2027: The AI Revolution & Challenges!",
+          "ಶಬರಿಮಲೆಯಲ್ಲಿ ಭಕ್ತರ ಪ್ರವಾಹ!- ದರ್ಶನ ಸಿಗದೇ ವಾಪಾಸ್! - Sabarimala Crisis: Devotees in Distress!",
+          "ರಾಜ್ಯದಲ್ಲೊಂದು ಘೋರ ದುರಂತ- ಅಪಘಾತಕ್ಕೆ 14 ಮಂದಿ ಬಲಿ!- ಮಧ್ಯರಾತ್ರಿ, ನಿದ್ರೆ ಮಂಪರು, ದುರಂತ!- Mysore Expressway",
+          "ಕನಕಪುರದಿಂದ HDK ಸ್ಪರ್ಧೆ!- DK v/s HDK- ಟಿವಿ ನಿರೂಪಕಿ ಮೂಲಕ ಸೇಡು!- Dk shivakumar Vs Hd kumaraswamy",
+          "ದೇಶದ ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ ದುಡ್ಡೇ ಖಾಲಿ!- 16 ವರ್ಷದ ಬಳಿಕ ಅದೇ ಸ್ಥಿತಿ!- ಜನ್ರ ಮೇಲೆ ಏನು ಪರಿಣಾಮ?- Cash Crisis",
+          "ಮಾಜಿ ಪ್ರಧಾನಿಗೆ ಗಲ್ಲುಶಿಕ್ಷೆ- ಭಾರತ-ಬಾಂಗ್ಲಾ ಗಡಿ ಹೈ ಅಲರ್ಟ್!- Sheikh Hasina: Rise, Fall & Death Sentence",
+          "ಎಮರ್ಜೆನ್ಸಿಗೆ ಕ್ಯಾಶ್ ಮನೇಲಿ ಇಟ್ಕೊಳಿ- ಜಾಗತಿಕ ಬ್ಯಾಂಕ್‌ಗಳು ಹೀಗ್ ಹೇಳಿದ್ಯಾಕೆ?-AI Cyber Attack: Global Banks",
+          "ಗೋವಾ ಕಥೆ ಮುಗೀತಾ?- ನನಗಾದ ಕೆಟ್ಟ ಅನುಭವ!- ಗೋವಾಗೆ ಹೀಗಾಗಿದ್ಯಾಕೆ?- Goa Tourism Crisis Explained",
+          "ಶಾಸಕರ ಆಸ್ತಿ ಪಟ್ಟಿ ರಿಲೀಸ್-1,37,38,00,00,000‌ ಆಸ್ತಿ- Karnataka MLAs Wealth Shock! ₹13,738 Crore Assets"
+        ]
+      },
+      {
+        "channel_name": "Raj Shamani",
+        "handle": "@rajshamani",
+        "video_count": 15,
+        "topics": [
+          "Why You Need To Start From Zero 🎯 | Raj Shamani #motivation #discipline #figuringout",
+          "Drop a YES if you have this type pf person in your life | Raj Shamani #Shorts #relationship",
+          "Comment “👍” if this clicked for you | Raj Shamani #Shorts #relationship",
+          "How Credit Scores Shape Your Financial Future | Bhavesh Jain | FO606 Raj Shamani",
+          "Comment “💯” if this is accurate | Raj Shamani #Shorts #mindset",
+          "Drop YES if you feel stuck because of people's opinions | Raj Shamani #Shorts #motivational",
+          "Train Your Brain to Win: Focus & Confidence | Gio Valiante | FO605 Raj Shamani",
+          "Comment 💯if you have done this | Raj Shamani #Shorts #relationship",
+          "Comment 💯if this felt true | Raj Shamani #Shorts #mindset",
+          "Peyush Bansal On Startup, IPO, Business, Money & India | Lenskart | FO604 Raj Shamani",
+          "Dropping Tonight 9:09PM | Raj Shamani #Shorts #podcast",
+          "Share this with that person and let them know how much they mean to you | Raj Shamani #Shorts",
+          "Comment TRUE if you've gone through this phase | Raj Shamani #Shorts #relationship",
+          "Are you more afraid of failing or being seen trying? | Raj Shamani #Shorts #quotes",
+          "Mindset Behind Building One Of The World's Most Iconic Car Brands | Santo Ficili | FO603 Raj Shamani"
+        ]
+      },
+      {
+        "channel_name": "Inconnect News",
+        "handle": "@inconnectnews",
+        "video_count": 14,
+        "topics": [
+          "AMCA Engine: Can India Finally Master Jet Tech? | Indian Defence Update | Inconnect News",
+          "Post-Operation Sindoor: India’s Massive Defence Factory Push | Indian Air Force | Inconnect News",
+          "Ganga Treaty Crisis: Did Modi Just Outsmart Bangladesh?, Ganga Water Treaty,India Bangladesh Tension",
+          "India’s LAC Defence: Why Infrastructure is the New Frontline | India vs China | Defence News",
+          "The Truth About India's New Oil Discovery: Energy Jackpot?",
+          "IAF Eyes 200 Tejas Mk2: India’s Biggest Fighter Jet Plan? | Indian Defence News | Inconnect News",
+          "India in Afghanistan: Why Pakistan is Trapped | India Pakistan Conflict | Inconnect News",
+          "DRDO’s Kaveri Engine: The End of India’s Tech Reliance? | Indian Defence Update | Inconnect News",
+          "Modi’s Ganga Strategy: Why Dhaka Is Panicking Right Now | India Bangladesh | Ganga Water Treaty",
+          "Operation Sindoor: India’s Biggest Impact on Pakistan Yet? | India Pakistan War | Indian Economy",
+          "India vs Pakistan: Is Balochistan The Real Breaking Point?, India Pakistan Conflict, Defence News",
+          "Kaveri Engine Trials: Can Tejas Succeed This Time? | India Philippines | Rafale | Defence News",
+          "Operation Sindoor: Did Turkey Underestimate India's Response? | Inconnect News",
+          "Why India Is Winning The Global Defence Manufacturing Race | Inconnect News"
+        ]
+      },
+      {
+        "channel_name": "Narendra Modi",
+        "handle": "@NarendraModi",
+        "video_count": 14,
+        "topics": [
+          "Young Teghbir narrates the Story of the Veer Sahibzade as PM Modi listens | #shorts | #veerbaldiwas",
+          "Nagaland’s Hornbill Festival sets an example in waste management! #MannKiBaat",
+          "\"इसके सर पर ढोल बजा सकते हो?\" 😂 PM Modi's playful banter with young sarod player | #shorts",
+          "Thirukkural now in 83 languages! Kashi Tamil Sangamam’s BIG milestone #MannKiBaat",
+          "India Biennale is a must-visit! 100+ exhibitions, 20+ venues across Delhi #MannKiBaat",
+          "When little Bhagwat Sharma left PM Modi in awe with Gita Shloka | #shorts",
+          "The smiles say it all! PM Modi's candid interaction with awardees of the Rashtriya Bal Puraskar",
+          "10,000+ words! India is making sign language more accessible #MannKiBaat",
+          "Braille is changing lives! How India is making education inclusive #MannKiBaat",
+          "Inside PM Modi's meet with the Rashtriya Bal Puraskar awardees",
+          "Why are armed forces in 25 countries turning to Yoga? PM Modi reveals in #MannKiBaat",
+          "Uttarakhand’s border villages are changing! The transformation you must see #MannKiBaat",
+          "USA gives Indian-Americans a special recognition! Here’s what happened #MannKiBaat",
+          "Indian Chillies are taking over the world! The hot sauce opportunity #MannKiBaat"
+        ]
+      },
+      {
+        "channel_name": "ReVIEW by Soukhya Gaonkar ",
+        "handle": "@ReVIEWbySoukhyaGaonkar",
+        "video_count": 11,
+        "topics": [
+          "ಅಯ್ಯಪ್ಪನ ದರ್ಶನವಿಲ್ದೆ 2.75 ಲಕ್ಷ ಕನ್ನಡಿಗರು ವಾಪಾಸ್!| sabarimala devotees crowd",
+          "ಆದಿವಾಸಿ ದಾಳಿ ಛತ್ತಿಸ್ಗಢದಲ್ಲೇ BJP ಬಿಗ್ ವಿನ್! ಸಂಸತ್ ನಲ್ಲಿ ಏನ್ ನಡೀತು ನೋಡಿ! Tribal Rights| Rahul Gandhi",
+          "ಮೋದಿ ಸರ್ಕಾರದಿಂದ ಆಧುನಿಕ ರಾಮಸೇತು? | pm modi govt planning modern ram setu?",
+          "BJP ಅಧ್ಯಕ್ಷ ಕುರ್ಚಿ ಮೆಗಾ ಸರ್ಪ್ರೈಸ್ ಪಂಚರಾಜ್ಯಕ್ಕೂ ಮುನ್ನವೇ ಘೋಷಣೆ! BJP STATE PRESIDENT | BYV | AMITHSHAH",
+          "ಮೋದಿ,ಧೋವಲ್ ಮಾಸ್ಟರ್ ಪ್ಲಾನ್! ಬೇಕಂತಲೇ ಹಸೀನಾ ಎಂಟ್ರಿ! Sheikh Hasina | Ajit doval",
+          "ರಾಜ್ಯದಲ್ಲಿ ಇದೆಂಥಾ ರೂಲ್ಸ್?ದೇಶದ ಕಾನೂನು ಪಾಲಿಸಿದ್ರೆ ಕರ್ನಾಟಕದಲ್ಲಿ ಕ್ರಿಮಿನಲ್ ಕೇಸ್!ಸಿಡಿದ BJP!Vande mataram",
+          "ಪಂಜಾಬ್ ಆಪರೇಷನ್ ಸಕ್ಸಸ್!ಎಲೆಕ್ಷನ್ ಮುನ್ನ ಮೆಗಾ ಡೆವಲಪ್ಮೆಂಟ್! AAP ಫಿನಿಶ್? ಶಾ ಲೆಕ್ಕ ಪಕ್ಕಾ! PUNJAB POLITICS",
+          "ಮಕ್ಕಳಿಗೆ ಮೋದಿ ಅತೀದೊಡ್ಡ ಗಿಫ್ಟ್! ಭವಿಷ್ಯ ಬದಲಿಸೋ ಕ್ರಾಂತಿ! ಭಾನುವಾರದ ಬಿಗ್ ನ್ಯೂಸ್! Prahlad Joshi| Modi",
+          "ಕೈಗೆ ಪರ್ಯಾಯ ಶಕ್ತಿ!ರಾಷ್ಟ್ರ ರಾಜಕಾರಣದ ದಿಕ್ಕೇ ಬದಲು?Rahul Gandhi | DMK | Modi",
+          "ದಾಖಲೆ ಇಟ್ಟ ಕೇಂದ್ರ ಮಂತ್ರಿ!ಕನ್ನಡಿಗರಿಗೆ ಭಾರಿ ಅನ್ಯಾಯ!ಕೈ ಸರ್ಕಾರ ಮಾಡಿದ್ದೇನು? Modi| Karnataka Congress",
+          "DKಗೆ ಮಂತ್ರಿ ಚೆಕ್ ಮೇಟ್! ಆಪರೇಷನ್ ಸ್ಟಾರ್ಟ್! ಬಂಡೆಗೆ ಅಸಲಿ ಸಂಕಷ್ಟ? CM Dkshivakumar | Karnataka Congress"
+        ]
+      },
+      {
+        "channel_name": "Masth Magaa",
+        "handle": "@MasthMagaa",
+        "video_count": 12,
+        "topics": [
+          "‌ರೈಲಿಗೆ ಕಲ್ಲು ಹೊಡೆದ್ರೆ ₹3,000 ದಂಡ, ಜೈಲು ಶಿಕ್ಷೆ ಫಿಕ್ಸ್! | Railways Amendment Bill 2026 | Masth Magaa",
+          "ಬಂದ್ ಆಗುತ್ತಾ UPI? | Indian Banks Cyber Attack | SBI | Kotak | Jio | UPI | RBI | Masth Magaa | Amar",
+          "ಪಾರ್ಲಿಮೆಂಟಲ್ಲಿ ಆದಿವಾಸಿ–ವನವಾಸಿ ಗದ್ದಲ! | US-Cuba Tension | Hasina Bangladesh | Masth Magaa",
+          "ಟ್ರಂಪ್ ಕೈಗೆ ಮತ್ತೊಂದು ದೇಶ? | US Cuba Tension | Trump | Cuban Missile Crisis Masth Magaa | Amar Prasad",
+          "ಹಸೀನಾನ ಗಲ್ಲಿಗೇರಿಸಿದ್ರೆ ಬಾಂಗ್ಲಾಗೆ ಕಾದಿದೆ | Hasina Returns | Bangladesh- India | Masth Magaa",
+          "ಭಾರತದ ಮುಂದಿನ ಟಾರ್ಗೆಟ್‌ ಸಿಂಧ್:‌ ಪಾಕ್ ಆತಂಕ | Hasina At Border | Bilawal Bhutto | Suttu Jagattu",
+          "ಓನರ್ ಇಲ್ಲದ ₹6 ಲಕ್ಷ ಕೋಟಿ ಕಂಪನಿ! | A.M Naik | L&T Takeover | Ambani-Birla| Leaders | Masth Magaa| Amar",
+          "ನೀವು ಎಲ್ಲ ಸಾಧಿಸಬಹುದು! | How to Get Addicted to Hard Works | Dopamine | Masth Magaa | Amar Prasad",
+          "ಬಿಜೆಪಿ ಕೂಟ ಸೇರಿದ ಮೊಹ್ಮದ್‌ ಶಮಿ | Sheikh Hasina Return | India-Bangla Border | Full News | Masth Magaa",
+          "ಮಾರ್ಕೆಟ್‌ ಎತ್ತೋಕೆ ಚೀನಾ ಮಾಡಿರೋದೇನು? | Artificial Economy Of China | Mast Maga | Amar Prasad",
+          "ಪುಡಿಗಟ್ಟಿದ ಪುಲಿಕೇಶಿ | ImmadiPulakesi PART 07 | Itihasa Darshana 76 | Masth Magaa | Amar Prasad",
+          "ನನ್ನ ಖಾಸಗೀ ಜೀವನಕ್ಕೆ ಬೆಲೆ ಕೊಡಿ: ವಿರಾಟ್! | Virat Kohli Kabini Holiday | Masth Magaa"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-29T02:56:01.328795+00:00",
     "total_new_videos": 604,
     "active_channels_count": 52,
@@ -4987,992 +5941,6 @@
           "ದಿಲ್ಲಿಲಿ 4 ಪಾಕಿಗಳು ಅರೆಸ್ಟ್‌! | Hasina Return | Bangla Border | BSF | Suttu Jagattu | Masth Magaa",
           "Feeling Tired Always? Hidden Hunger | Vitamin Deficiency | Health Tips | Masth Magaa | Amar Prasad",
           "RSS ವೇದಿಕೆ ಕೆಳಗೆ ನಿಂತ ಶಾ ಗುಟ್ಟೇನು? | Amit Shah RSS | 2029 Election | | Masth Magaa | Amar Prasad"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-27T13:07:14.342045+00:00",
-    "total_new_videos": 615,
-    "active_channels_count": 52,
-    "channels": [
-      {
-        "channel_name": "BBC News",
-        "handle": "@BBCNews",
-        "video_count": 13,
-        "topics": [
-          "Why you need a headset to see this pianist | BBC News",
-          "Is Russia trying to push Nato with actions in Finland? #Finland #Russia #BBCNews",
-          "Why is traditional Korean food struggling at home. #BBCNews",
-          "Russian launches strikes across Ukraine as Christmas ceasefire ends | BBC News",
-          "Rescuers attempt to find survivors after deadly landslides in Ecuador. #BBCNews",
-          "On set with the cast of the new Harry Potter TV series | BBC News",
-          "Russia strikes Kyiv as Christmas ceasefire ends. #Ukraine #Kyiv #Russia #BBCNews",
-          "Russia hits Ukraine with ballistic missiles shortly after Christmas ceasefire ends | BBC News",
-          "Is your brain creating your reality? | BBC Radical",
-          "How can you tell if your wrapping paper is recyclable? #BBCNews",
-          "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it | BBC News",
-          "Why does Christmas dinner make you sleepy? #Christmas #News #BBCNews",
-          "King Charles III delivers Christmas message for 2026 #AI Technology #BBCNews"
-        ]
-      },
-      {
-        "channel_name": "Al Jazeera English",
-        "handle": "@aljazeeraenglish",
-        "video_count": 10,
-        "topics": [
-          "China's robot revolution: From record-breaking runners to AI companions",
-          "Nurse survives DR Congo clinic attack as Ebola cases soar | AJ #shorts",
-          "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-          "Crowd crushes at Christmas charity events kill dozens in Nigeria | AJ #shorts",
-          "Strait of Hormuz attacks: Oman faces growing human and environmental costs",
-          "One killed as two trains collide in northern Egypt | #AJ shorts",
-          "Hezbollah confirms senior commander killed in Israeli strike near Beirut",
-          "Panic inside New Jersey shopping mall amid reports of active shooter | AJ #shorts",
-          "US ambassador says Cuba is the ‘most isolated’ it has ever been | AJ #shorts",
-          "Chad's military says 56 soldiers killed in Boko Haram attack in Lake Chad region"
-        ]
-      },
-      {
-        "channel_name": "Reuters",
-        "handle": "@Reuters",
-        "video_count": 14,
-        "topics": [
-          "Hezbollah supporters block airport as protests resume",
-          "Families grieve five children killed in Kinshasa's floods",
-          "Ecuador clears mud as El Niño rains leave at least 17 dead",
-          "CCTV footage shows Christmas Day landslide in Indonesia",
-          "💻 'Artificial' star Andrew Garfield on scrutinizing powerful people",
-          "Supporters await Hasina's return to Bangladesh, cars torched",
-          "Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city",
-          "US fire-truck prices double, deliveries lag",
-          "Giant ancient mosaic unearthed at school of Alexander the Great",
-          "Diving Santa graces Kuala Lumpur aquarium for Christmas",
-          "Iranians hope for peace at Christmas time",
-          "US Navy warship spotted off Cuba as tensions rise",
-          "Inside one of the world's most futuristic libraries",
-          "China's lab-grown diamond boom shakes global industry"
-        ]
-      },
-      {
-        "channel_name": "Associated Press",
-        "handle": "@AssociatedPress",
-        "video_count": 15,
-        "topics": [
-          "Women cycle through streets of Pakistani city in event promoting female empowerment",
-          "Kim Jong Un opens a new ski resort as his daughter is shown skiing",
-          "Mamdani attends Kwanzaa celebration in New York City",
-          "Clashes erupt between protesters and police during anti-government protest in Israel",
-          "Israel says it struck a Hezbollah official in the Mount Lebanon area near Beirut",
-          "Hezbollah supporters block Beirut airport road a day after Christmas pause",
-          "Aftermath of Russian attack on Ukraine after Christmas truce ends",
-          "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
-          "Londoners spend Boxing Day on the River Thames, 1931",
-          "How people in Bethlehem, Gaza, Ukraine and across the world celebrated Christmas",
-          "Bangladesh guards patrol Indian border as ousted leader Hasina plans to end exile and return home",
-          "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-          "Pope Leo XIV highlights wars and the challenges of AI in Christmas Mass",
-          "King Charles III and members of the royal family attend a Christmas service",
-          "Zelenskyy visits children as Ukrainians attend Mass during a Christmas ceasefire"
-        ]
-      },
-      {
-        "channel_name": "DW News",
-        "handle": "@dwnews",
-        "video_count": 10,
-        "topics": [
-          "Fire at Brazilian retirement home kills at least 14 | DW News",
-          "Why the world can't escape America's currency | The Dip Podcast",
-          "Fuel for discussion: Firecrackers for private use in Germany | DW News",
-          "Pro-Netanyahu protests turn violent in Israel | DW News",
-          "Signs of US military buildup near Cuba stoke speculation of attack preparations | DW News",
-          "Are Indonesia's geothermal projects really creating local jobs? | DW News",
-          "Israel targets senior Hezbollah figure in strike near Beirut | DW News",
-          "Bangladesh unrest grows ahead of Sheikh Hasina's planned return | DW News",
-          "Tensions flare in Bangladesh ahead of Sheikh Hasina’s planned return | DW News",
-          "Russia pounds Kyiv as Christmas truce ends: What's Putin's strategy? | DW News"
-        ]
-      },
-      {
-        "channel_name": "FRANCE 24 English",
-        "handle": "@France24_en",
-        "video_count": 12,
-        "topics": [
-          "El Nino to persist well into 2027 • FRANCE 24 English",
-          "Serbia to choose a president • FRANCE 24 English",
-          "Premier League: Manchester City put pressure on Arsenal in Boxing Day return • FRANCE 24 English",
-          "Hezbollah confirms death of chief of staff in Israeli strike • FRANCE 24 English",
-          "Hezbollah supporters resume protests • FRANCE 24 English",
-          "Serbia to hold presidential election • FRANCE 24 English",
-          "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends • FRANCE 24 English",
-          "Jihadist attacks in Lake Chad basin resurge • FRANCE 24 English",
-          "Boko Haram attacks kill 56 in Chad • FRANCE 24 English",
-          "Russia restarts strikes across Ukraine • FRANCE 24 English",
-          "South America is grappling with El Niño weather phenomenon • FRANCE 24 English",
-          "Ukraine: Several Russian strikes reported after Christmas truce ends • FRANCE 24 English"
-        ]
-      },
-      {
-        "channel_name": "Sky News",
-        "handle": "@SkyNews",
-        "video_count": 9,
-        "topics": [
-          "Could Labour be heading for an election comeback?",
-          "From spy to president: How Putin's KGB past may have shaped his mindset",
-          "Do AI models have a kill switch?",
-          "From Russia with love: retracing Agent Putin’s steps in East Germany",
-          "Is Trump getting ready to attack Cuba?",
-          "Boxing Day hunts meet as Labour MPs push for a ban on trail hunting",
-          "Will attacks on Ukraine continue into the next ceasefire?",
-          "Everton and Sunderland among clubs affected by ban on unlicensed gambling sponsors‌",
-          "Double killer Simon Levy a suspect in nine other incidents on public transport"
-        ]
-      },
-      {
-        "channel_name": "euronews",
-        "handle": "@euronews",
-        "video_count": 8,
-        "topics": [
-          "Latest news bulletin | December 27th, 2026 – Midday",
-          "Snow Forecast (2026/12/27)",
-          "Russian missiles target Kyiv after Christmas truce ends",
-          "Finland reports new suspected Russian plane violation after protest over downed missile",
-          "Serbia holds presidential elections after factory blast and political shift",
-          "Latest news bulletin | December 26th, 2026 – Midday",
-          "New discovery at Saqqara, one of Egypt's most important burial grounds, reveals royal sarcophagi",
-          "Passengers drop 'emotional baggage' at Philadelphia airport before embarking on holiday travels"
-        ]
-      },
-      {
-        "channel_name": "TRT World",
-        "handle": "@trtworld",
-        "video_count": 8,
-        "topics": [
-          "Pro-Netanyahu protesters clash with Israeli police, set fires",
-          "Africa's jobless graduates risk their lives for work",
-          "Mass protests sweep Europe in year of discontent",
-          "Israeli military says it struck senior Hezbollah member",
-          "Palestinians in occupied West Bank cut off from services",
-          "Israel naval forces restrict access to Gaza waters",
-          "Anti-government demonstrations under way in Tel Aviv",
-          "Türkiye hosts rapid and blitz championships for the first time"
-        ]
-      },
-      {
-        "channel_name": "africanews",
-        "handle": "@africanews",
-        "video_count": 5,
-        "topics": [
-          "Goma diocese hosts Christmas meal for those most vulnerable to eastern DRC war",
-          "At least 20 women killed in second Nigeria holiday stampede",
-          "Israeli Defence Minister urges probe of Netanyahu over Iran strike plans",
-          "Ebola deaths top 7,000 in DR Congo as violence hinders response",
-          "Iran says more tankers caught fire after hitting mines in Hormuz Strait"
-        ]
-      },
-      {
-        "channel_name": "WION",
-        "handle": "@WION",
-        "video_count": 14,
-        "topics": [
-          "Sheikh Hasina's Return: Angry Messages Ring Out Across Benapole Border | WION Shorts",
-          "Japan Warns Of Possible Megaquake, Urges Residents To Stay Prepared | WION",
-          "India's Iconic Floating Post Office Partially Sinks in Dal Lake After Heavy Snowfall | WION Shorts",
-          "Breaking: Hasina Urges Party Workers to Mobilise Ahead of Return | WION",
-          "'March to Benapole': Sheikh Hasina to Supporters |High-Level Security Meet at Petrapole Border |WION",
-          "India's Iconic Floating Post Office Partially Sinks in Dal Lake After Heavy Snowfall |WION Originals",
-          "Virat Kohli's Privacy Concerns After Fans Crowd His Car | WION",
-          "'17,000 Robots Worth $196.8 Mn Exported by China in Nine Months' | WION News",
-          "Iran-Backed Faction Asks Residents to Keep 250 Meters Clear | WION News",
-          "Hasina's Homecoming: Dhaka Tightens Security Along The India Border | WION News",
-          "Suspected Russian Interference Puts Flight Safety in Focus | WION News",
-          "Hasina to Be 'Arrested Immediately' If She Returns | IRGC: 2 Oil Tankers Hit Mines, Catch Fire| WION",
-          "Sheikh Hasina Calls on Supporters to March Towards Benapole Border | WION Breaking",
-          "Hasina's Return Countdown: Kolkata on Alert, Dhaka Braces for Showdown | WION"
-        ]
-      },
-      {
-        "channel_name": "Firstpost",
-        "handle": "@Firstpost",
-        "video_count": 12,
-        "topics": [
-          "LIVE: Sheikh Hasina To Reach Kolkata Today! Bangladesh Return Plan Revealed",
-          "Israel Protests Turn Violent: 100 Arrested, 31 Police Officers Injured",
-          "Trump Moves 22 Military Tankers Near Cuba | Firstpost",
-          "Kash Patel Unleashes Fury After Senator Welch Puts Trump's FBI Credibility on the Line  | US Senate",
-          "‘Immediate Arrest’: Bangladesh Warns Sheikh Hasina Ahead of Return",
-          "Trump Moves 22 Military Tankers Near Cuba, Sparks Intervention Fears | FP Video",
-          "LIVE: Sheikh Hasina to Arrive in Kolkata! Bangladesh Return Plan Set for December 28",
-          "India’s $19.8 Billion Wedding Tourism Race | Can India Beat Thailand and Italy? | FP Explains",
-          "AI Conspiracy Theories:  Deepfakes, Fake People & The Dead Internet Theory | Vantage Edit",
-          "El Niño's Biggest Victims: India, France, Nepal & the Nations Paying the Price in 2026 |Planet Pulse",
-          "Biggest Climate Disasters of 2026: The Deadliest and Most Devastating | Planet Pulse",
-          "'You're a Liar, Resign Immediately!' Pat Ryan Lashes Out at Hegseth Over US-Iran War Casualities"
-        ]
-      },
-      {
-        "channel_name": "CNA",
-        "handle": "@channelnewsasia",
-        "video_count": 7,
-        "topics": [
-          "Middle East conflict: Senior Hezbollah commander killed in Israeli strike south of Beirut",
-          "Bangladesh unrest: Sheikh Hasina will be arrested immediately if she returns, says chief prosecutor",
-          "Malaysia politics: Ahmad Zahid Hamidi says BN will honour commitment to unity government",
-          "Body of bus driver involved in CTE rampage leaves mortuary",
-          "CCTV footage shows landslide in Indonesia on Christmas Day",
-          "Rising soybean prices squeeze Indonesia’s tempeh and tofu makers",
-          "Malaysia immigration system glitch: Travellers in Singapore say delays common during festive season"
-        ]
-      },
-      {
-        "channel_name": "NHK WORLD-JAPAN",
-        "handle": "@NHKWORLDJAPAN",
-        "video_count": 13,
-        "topics": [
-          "The Ocean and the Lives Behind Every Bite - EKIBEN JAPAN",
-          "How Japanese Nuns Spice Up the Winter #NHKWORLDJAPAN",
-          "Blueberry - Trails to Oishii Tokyo",
-          "Supermoon shines on Christmas EveーNHK WORLD-JAPAN NEWS #shorts",
-          "The Latest Trends in Ekiben - Japan Railway Journal",
-          "Santa brings Christmas cheer to closing school in JapanーNHK WORLD-JAPAN NEWS #shorts",
-          "Tofu undergoes freeze-drying in Fukushima's winter windsーNHK WORLD-JAPAN NEWS #shorts",
-          "Japanese monkeys relax by a roaring fireーNHK WORLD-JAPAN NEWS #shorts",
-          "AKIKO YANO TRIO [2/2] - tiny desk concerts JAPAN",
-          "AKIKO YANO TRIO [1/2] - tiny desk concerts JAPAN",
-          "Fire walk ritual marks new start at end of yearーNHK WORLD-JAPAN NEWS #shorts",
-          "New Year's bonsai prepared at Japan's Imperial PalaceーNHK WORLD-JAPAN NEWS #shorts",
-          "MAGOKORO BROTHERS [2/2] - tiny desk concerts JAPAN"
-        ]
-      },
-      {
-        "channel_name": "South China Morning Post",
-        "handle": "@SouthChinaMorningPost",
-        "video_count": 13,
-        "topics": [
-          "How are Southeast Asians being tricked into Russia’s war?",
-          "Are China’s stunt live streams getting too extreme?",
-          "‘Demon Chef’ Alvin Leung’s leftover turkey congee",
-          "Mandarin prayer echoes Pope Leo’s peace call",
-          "Thailand gives reggae a Buddhist twist",
-          "Hong Kong dog shelter secures right to stay open for now",
-          "Athletes run for days in Hong Kong’s ‘weirdest’ race",
-          "Chinese idiom ‘people mountain people sea’ added to Oxford dictionary",
-          "China leads AI toy boom globally despite safety fears",
-          "Christmas drones light up Hong Kong",
-          "Families claim remains of India mine blast victims",
-          "Can Indonesia end the violence in Papua?",
-          "Train derails in Tokyo, injuring 5"
-        ]
-      },
-      {
-        "channel_name": "ABC News (Australia)",
-        "handle": "@abcnewsaustralia",
-        "video_count": 8,
-        "topics": [
-          "Netanyahu continues to incite anti-government protests in Israel | ABC NEWS",
-          "Sheikh Hasina's planned return sparks violent protests in Bangladesh | ABC NEWS",
-          "Deadly Russian strikes hit Ukraine as Christmas ceasefire ends | ABC NEWS",
-          "'Tactical' battle between yachts after slow start to Sydney Hobart 2026 | ABC NEWS",
-          "Pro-Netanyahu protesters block Tel Aviv’s major highway | ABC NEWS",
-          "Cyclone season underway as tropical low strengthens off Queensland coast | ABC NEWS",
-          "Russian bombardment of Ukraine resumes as Finland fears war spillover | ABC NEWS",
-          "How Christians around the world gathered for Christmas | ABC NEWS"
-        ]
-      },
-      {
-        "channel_name": "CNN",
-        "handle": "@CNN",
-        "video_count": 12,
-        "topics": [
-          "Nolan Wells’ parents describe first Christmas without their son",
-          "Take or Tea: 2026 edition | Engagement Party",
-          "CNN debates Trump’s ‘graveyard’ post, Red Cross HQ sale & more | NewsNight this week",
-          "Passengers film train derailment in Taiwan",
-          "Gov. Whitmer  says she wants to meet the men who plotted to kidnap her",
-          "Number 7 raised atop One Times Square ahead of New Year's Eve",
-          "Jet Li reveals why ‘Romeo Must Die’ was the $25 million ‘sh*t burger’ that changed his life",
-          "Russia unleashes attacks on Ukraine as Christmas truce ends",
-          "‘Trump graveyard’ post backlash, Red Cross building sale & more | Erin Burnett OutFront this week",
-          "The animals that owned 2026",
-          "Fireworks explode during large fire in Philippines",
-          "US warship off Cuba as fears of military strike mount"
-        ]
-      },
-      {
-        "channel_name": "PBS NewsHour",
-        "handle": "@PBSNewsHour",
-        "video_count": 10,
-        "topics": [
-          "Penney: Heroism of Flight 93 passengers 'gives me hope'",
-          "Russian missile strikes hit Kyiv after Christmas truce",
-          "China threatens retaliation if Trump signs AI chip bill",
-          "8 days until a new Congress, fun facts #shorts",
-          "The national security lessons from Flight 93",
-          "The pilot prepared to sacrifice everything on 9/11",
-          "PBS News Hour live episode, Dec. 25, 2026",
-          "West Bank Christians celebrate Christmas amid attacks on homes and churches",
-          "News Wrap: Finland says object shot down in its airspace was likely a Russian missile",
-          "9 days until a new Congress, fun facts #shorts"
-        ]
-      },
-      {
-        "channel_name": "ABC News",
-        "handle": "@ABCNews",
-        "video_count": 13,
-        "topics": [
-          "Dog rescued by firefighters after getting stuck between walls",
-          "Surveillance footage captures landslide on Christmas Day",
-          "LIVE: ABC News Live - Saturday, December 26",
-          "Close up with the Times Square New Year's Eve ball as workers add the 2027 numerals",
-          "Travel trends and tips for your next vacation",
-          "Good Morning America Full Broadcast — Saturday, December 26, 2026",
-          "Russia strikes Ukraine after Christmas ceasefire expires",
-          "U.S. warship spotted off the coast of Cuba",
-          "Christmas truce comes to an end in Ukraine and Russia",
-          "Good Morning America: News to start your day | December 26",
-          "2026: The Biggest Moments in Entertainment, Pop Culture and Sports. What You Need to Know",
-          "Notorious: Ghislaine Maxwell (Rebroadcast)",
-          "LIVE: ABC News Live - Friday, December 25"
-        ]
-      },
-      {
-        "channel_name": "NBC News",
-        "handle": "@NBCNews",
-        "video_count": 10,
-        "topics": [
-          "Good News Year-Ender: The moments of kindness and connection that inspired us in 2026",
-          "U.S. warship spotted near Cuba as Trump weighs military action",
-          "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-          "Zaire Franklin speaks out about controversial play against Bears",
-          "Extreme weather knocks down trees as flooding impacts U.S.",
-          "Franklin: ‘I’ve never played dirty in my life’",
-          "Florida police: 'One of the most horrific incidents we've had to deal with'",
-          "Man says he ‘killed his family’ over Christmas weekend",
-          "Man kayaks in his basement after storms flood homes",
-          "Cameras capture landslide in Indonesia"
-        ]
-      },
-      {
-        "channel_name": "CBC News",
-        "handle": "@CBCNews",
-        "video_count": 13,
-        "topics": [
-          "Rogers warns customer data may have been accessed in cyberattack",
-          "Cyberattack on Rogers may have accessed customer data",
-          "Finland reports suspected Russian airspace breach as Moscow strikes Kyiv",
-          "These are our fave video games of 2026.What’s your pick?",
-          "How wild is The Debut? Just ask actress Julianne Moore",
-          "Russia, Ukraine accuse each other of violating Christmas ceasefire",
-          "Some AI chatbot medical advice inconsistent with safety standards: study | Hanomansing Live",
-          "Watch the Prime Minister’s 2026 Christmas message",
-          "Political Pulse panel on stories to watch in 2027 | Power & Politics",
-          "Should you trust medical advice from an AI chatbot?",
-          "Why is NYC banning horse-drawn carriages?",
-          "Who was naughty and who was nice in Alberta politics | West of Centre",
-          "How I rediscovered Christmas magic after losing my sense of smell"
-        ]
-      },
-      {
-        "channel_name": "Bloomberg Television",
-        "handle": "@markets",
-        "video_count": 15,
-        "topics": [
-          "Santa Claus Rally, Cuba is 'Shaky' |  Bloomberg This Weekend: Dec 27 2026",
-          "Christmas Saturday Special",
-          "MLB Lockout Threatens 2027 Baseball Season",
-          "Power On: Will the Smart Glass Market Overcome Privacy Concerns?",
-          "Power On: What to Expect from OpenAI’s Voice-Controlled System",
-          "Charley Ellis on the Power of Compounding",
-          "AI Is Supercharging Criminal Cyber Attacks",
-          "Power On: Will Apple Roll Out Agentic Siri AI in 2027?",
-          "AI Trade Faces Test on Returns Says Troy Gayeski",
-          "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
-          "Stocks edge higher following US-China trade truce extension",
-          "How China Runs an Alleged Intelligence Asset Like Alice Huang",
-          "Chelsea Clock Company Bets on Market For Heritage Pieces",
-          "What’s Really the Best Way To Get A Stain Out of a Shirt?",
-          "S&P 500 Set for Second Weekly Gain; US, China Extend Trade Truce; US Diesel Falls Below $5/Gallon"
-        ]
-      },
-      {
-        "channel_name": "Financial Times",
-        "handle": "@FinancialTimes",
-        "video_count": 15,
-        "topics": [
-          "The ultimate sour cocktail | FT #shorts",
-          "Where should investors put their money? | FT #shorts",
-          "Was George Peabody the real life Ebenezer Scrooge? | FT #shorts",
-          "Are young people’s financial desperation being exploited? | FT #shorts",
-          "The SpaceX moonshot | FT Film",
-          "Andreessen Horowitz invested in 'nudify' apps and sex chatbots | FT #shorts",
-          "The Unhedged 2026 year-end quiz | FT #shorts",
-          "Are we prepared for AI hacks? | FT #shorts",
-          "What exactly is happening in the UN? | FT #shorts",
-          "What’s in store for UK politics in 2027? | FT #shorts",
-          "The best films of 2026 | FT #shorts",
-          "The best Christmas present? | FT #shorts",
-          "Did Roman Abramovich help Russia build a money-laundering network? | FT #shorts",
-          "Are we building up to a ‘catastrophic’ AI hacking event? | FT #shorts",
-          "Why is China winning the car wars? | FT #shorts"
-        ]
-      },
-      {
-        "channel_name": "The Economist",
-        "handle": "@TheEconomist",
-        "video_count": 12,
-        "topics": [
-          "Why hangovers get worse as you get older | The Economist",
-          "AI in 2027: faster than anyone expects | The Economist",
-          "The moments that changed the world in 2026 | The Economist",
-          "Why are saunas booming? | The Economist",
-          "How has Vladimir Putin weaponised wine? | The Economist",
-          "The biggest dangers to the world economy in 2027",
-          "What could derail the global economy in 2027? | The Economist",
-          "Country of the year 2026: why we chose Hungary | The Economist",
-          "Can Barbie’s maker survive? | The Economist",
-          "Are scientists close to slowing the biological clock? | The Economist",
-          "Can this machine help you live longer?",
-          "Putin is using “gangster conscription” to fuel his war | The Economist"
-        ]
-      },
-      {
-        "channel_name": "TLDR News Global",
-        "handle": "@TLDRnewsGLOBAL",
-        "video_count": 15,
-        "topics": [
-          "Israel’s Protests Escalate: What Next?",
-          "How Iran’s ‘Axis of Resistance’ Fell Apart",
-          "Why Ethiopia and Sudan are Edging Towards War",
-          "Trump Vetoes the Epstein Files (and is then overruled): What Next?",
-          "Why Australia’s Populist Right Is on the Rise",
-          "Could Israel Be Headed for Civil War?",
-          "Why Violence Erupted in Indonesian Papua",
-          "Why America’s Two-Party System Is So Hard to Break",
-          "Canada’s New ‘North Star’ Foreign Policy Explained",
-          "Why the US Trade Deficit is Exploding",
-          "We Need to Talk About the UAE",
-          "Is North Korea’s Economy Actually Booming?",
-          "Why the Yen is Crashing (Again)",
-          "Israel’s (Likely) New Government Explained",
-          "Why Trump’s Approval Keeps on Dropping"
-        ]
-      },
-      {
-        "channel_name": "TLDR News EU",
-        "handle": "@TLDRnewsEU",
-        "video_count": 15,
-        "topics": [
-          "The EU’s Plan to Europeanise Netflix",
-          "America Blames Russia for Serbia’s Explosion: What Next?",
-          "How Sweden Became a Pop Powerhouse",
-          "Can Israel’s New Government Reset Ties with the EU?",
-          "The EU Moves Towards a Digital Euro: What Next?",
-          "America is Becoming More Unequal, But Europe Isn't: Why?",
-          "Russian Bond Yields Surge: So What?",
-          "Lisnard Surges in the Polls: Could He Actually Fix France?",
-          "The EU’s New Anti-Coercion Toolbox Explained",
-          "Why Le Pen and Weidel are Already Arguing",
-          "What Now for the European Left?",
-          "Why Spain’s Election Might Reignite Separatism",
-          "Why Europe’s EU Inc Ambitions are Falling Apart",
-          "Why the Dutch Left is On the Rise",
-          "The MATCH Act: Trump’s New Plan to Control ASML"
-        ]
-      },
-      {
-        "channel_name": "DEF Tallks  by Aadi",
-        "handle": "@deftalksbyaadi",
-        "video_count": 10,
-        "topics": [
-          "Can Rahul & Akhilesh Stop Yogi Adityanath & BJP's 300 Seat Target? Dhirendra Pundhir, Eklavya Singh",
-          "Why India's Balochistan Step Shocked Pakistan? How Will Asim Munir Respond? Tilak Devasher, Aadi",
-          "Has Western Media Gone Nuts? Reuters to Economist, Anti India Games I Sandiip Gandotra",
-          "Who Wants to Stop India? Trade Deal, Modi vs Rahul Gandhi, Pak & B'desh I Maj Gen Rajiv Narayanan",
-          "Trump Targets $100 Billion Indian GCC Plan, Trade Deal Done? Aadi Pathikrit Show",
-          "Chinese J-10 Fighters in Bangladesh! Real Threat to India or Geopolitical Show? Who Pays? Aadi",
-          "How is India Ending China's Biggest Advantage? India's Silent Himalayan Build Up I Aadi",
-          "Pakistan's TWO ACTIVE Fronts, Pahalgam 2 Plan, Indian Intelligence Action, China vs US I Levina Aadi",
-          "The End of Illegal NGO Funding? Amit Shah’s New FCRA CRACKDOWN Begins I Aadi",
-          "How is India Fixing META? Modi Govt Vs Whatsapp & National Security I Aadi Pathikrit Show"
-        ]
-      },
-      {
-        "channel_name": "India Decoded by Anirudh",
-        "handle": "@IndiaDecodedAA",
-        "video_count": 13,
-        "topics": [
-          "BRO Sets 2 World Records: World's Largest 3D-Printed Building & High-Altitude Oxygen Café in Ladakh",
-          "Huge. Manipur Fences 100 km of Myanmar Border in 18 Months. Free Movement Regime Ends",
-          "India Unveils 10-Qubit Quantum Chip! Why Does Something So Tiny Need a Giant Fridge?",
-          "India Snubs US Market! Seafood Exports Hit Record ₹74000 Crores. Shrimp Exports Boom!",
-          "Huge Breakthrough. DRDO to Now Build Missiles using 3D Printing.",
-          "India Shocks Everyone! Semiconductor Exports Rise 7 Times to $1 Billion! China Importing from India.",
-          "Huge Turnaround For West Bengal. Finally! After 18 Singur to become Mega Industrial Hub! JSW",
-          "India Cracks Jet Engine Code! MIDHANI Develops NICKEL SUPERALLOYS for Jet Engines.",
-          "India Ends Chinese Sabotage! Unveils Its Largest Ever TBM! BEML Finally Sets Up 1st TBM Factory",
-          "MP's Engineering Marvel: 12 km Tunnel Links Narmada and Son Basins Using Only Gravity",
-          "No Time Wasted. India to Build Jet Engines. DRDO Orders 11 Machines to Test JET ENGINE METALS!",
-          "India Holds all The Cards! Tarique Rahman Seeks India Visit Now! This is The Main Reason.",
-          "India Cracks Jet Engine Code! Develops NICKEL SUPERALLOYS for Jet Engines. Huge Boost For Kaveri"
-        ]
-      },
-      {
-        "channel_name": "World Affairs by Unacademy",
-        "handle": "@WorldAffairsUnacademy",
-        "video_count": 15,
-        "topics": [
-          "KIDS BOMBED AT 2 AM! Pakistan Strikes Afghan Homes, 12 Killed: Where Is The Outrage? | Kinjal",
-          "RUSSIAN MISSILE IN FINLAND! NATO on Alert After Airspace Violation | Aditya Pratap",
-          "BANGLADESH POLITICAL SHOWDOWN! Hasina's Return Challenge & Tarique Rahman's Power Show",
-          "MALDIVES BANS CHRISTMAS! Muizzu's New Crackdown on Tourists & Resorts | Aditya Pratap",
-          "PAK PM ADMITS DEFEAT! \"We Just Kept Watching\" As India's Economy Grew 10X Bigger | Kinjal",
-          "BENGALURU SHAKES WASHINGTON! Why Trump Targets India's GCC Jobs Days After the Trade Deal | Kinjal",
-          "SHEIKH HASINA'S DEC 26 RETURN! Awami League Mobilises, Bangladesh on Edge | Aditya Pratap",
-          "ISI CAUGHT HIDING ISIS! Taliban Bombs Secret Base in Pakistan, Munir's Double Game Exposed | Kinjal",
-          "TARIQUE RAHMAN'S BIG U-TURN! Boycotted India for China, Now Sends Delhi Visit Proposals | Kinjal",
-          "SHEIKH HASINA TO RETURN? Bangladesh's Political Crisis & Tarique Rahman's Dilemma | Aditya",
-          "TURKEY'S CALIPHATE PLAN IN INDIA! Yogi's UP ATS hunts pro-Erdogan tycoon in Khilafat case | Kinjal",
-          "TALIBAN VOWS REVENGE! Pakistan Bombs Afghanistan, Shehbaz Admits India Far Ahead, 10X GDP | Kinjal",
-          "INDIA DESTROYED IT, PAKISTAN IS REBUILDING IT! LeT's Muridke Base Exposed | By Aditya Pratap",
-          "BANGLADESH FIRES AT 'INDIAN' DRONE! Sheikh Hasina, 100 Leaders Set Return, Tarique Sweats | Kinjal",
-          "DG ISPR GRILLED BY PAK MEDIA! If India did Reko Diq, why bomb Afghanistan? Delhi hits back | Kinjal"
-        ]
-      },
-      {
-        "channel_name": "StudyIQ IAS",
-        "handle": "@StudyIQEducationLtd",
-        "video_count": 10,
-        "topics": [
-          "Weekly PIB Analysis | 13th Dec to 19th December 2026 | by Prithu Jaiman | StudyIQ IAS",
-          "Railways Amendment Bill Explained, 37-year-old law to change | Ankit Agrawal Study IQ",
-          "The Hindu newspaper Analysis | 27 Dec 2026 | UPSC Current Affairs | PIB & Editorial | StudyIQ",
-          "Seven Indian banks hit by cyberattacks | Ankit Agrawal Study IQ",
-          "UPSC Prelims 2027 | Polity Smart Revision | Fundamental Rights Explained | StudyIQ IAS",
-          "Congress & Pre Congress Association  |Modern History PYQ's for UPSC Prelims 2027 |StudyIQ IAS",
-          "The Indian Express Newspaper Analysis | 26 December 2026 | UPSC Current Affairs |PIB |StudyIQ",
-          "The Indian Express Newspaper Analysis | 28 December 2026 | UPSC Current Affairs |PIB |StudyIQ",
-          "UPSC Prelims 2027 Geography | Continental Drift Theory & Plate Tectonics | Important PYQs Discussion",
-          "Lakshadweep Crisis: Priyanka Gandhi's big allegation | Ankit Agrawal Study IQ"
-        ]
-      },
-      {
-        "channel_name": "Coffee With Sumeet Jain",
-        "handle": "@coffeewithsumeetjain",
-        "video_count": 12,
-        "topics": [
-          "NO TREATY.. NO DATA.. Why Govt SELLING B.R.O.? | CWSJ-4000 | Sumeet Jain",
-          "क्या BHARAT ने दिया Putin को धोखा? 16 Secret Deals in 24 Hours With Pakistan! #indiarussiarelations",
-          "BREAKING: PUTIN DUMPS BHARAT? SECRET 16 DEALS SIGNED WITH Pakistan | CWSJ-3999 | Sumeet Jain",
-          "MUNNI बदनाम हुई, GOVT तेरे लिए, SHOCKING- RBI बना भिकारी | CWSJ-3798 | Sumeet Jain",
-          "Did you Notice What Ajit DOVAL Did? CHECKMATE Pakistan & Turkey #geopolitics #indiapakistan",
-          "\"DELHI DECLARATION\" SHOCKS WORLD | CWSJ-3997 | Sumeet Jain",
-          "GAME OVER, RAWALPINDI! USA Blacklists Nur Khan,Kabul Kills 60 ISI Agents #rawalpindi #usa #pakistan",
-          "GAME OVER, RAWALPINDI! USA Blacklists Nur Khan, Kabul Kills 60 ISI Agents | CWSJ-3996 | Sumeet Jain",
-          "₹3.4 Lakh Crore VANISHED, RBI, SEBI & Parliament Panic | CWSJ-3995 | Sumeet Jain",
-          "CHINA HACKS INDIAN BANKS, Rs 92 Cr Vanish Overnight #china#indianbanks #indiachinaissue #geopolitics",
-          "CHINA ATTACKS INDIAN BANKS, 1100 transactions, 57 banks | CWSJ-3994 | Sumeet Jain",
-          "RAHU-L Declares War With Bharat, Kar-Natak to Have SEPERATE FLAG #karnataka #indianpolitics"
-        ]
-      },
-      {
-        "channel_name": "India Global Review",
-        "handle": "@IndiaGlobalReview",
-        "video_count": 14,
-        "topics": [
-          "China Unveils Giant Illuminated Ice Sculptures at Changchun Winter Park | IGR",
-          "Republican Politician Vivek Ramaswamy Takes Varanasi Trip | IGR",
-          "Snow Sculpture Display in China Earns Guinness World Record | IGR",
-          "Hundreds brave chilly Vltava waters for Prague's 80th Christmas swim | IGR",
-          "Flooding Hits Peru’s Coast Amid Strong El Niño | IGR",
-          "Hezbollah Senior Commander Killed in Israeli Strikes | IGR",
-          "Sports Scandals 2026: Trump, FIFA, Olympic Controversies & Cricket's Biggest Battles | IGR",
-          "Pro-Netanyahu Protests Over New Government Turn Violent in Tel Aviv | IGR",
-          "LIVE: Hasina’s New Return Plan | Trump to Invade Cuba? | AI Agents Go Rogue | The Palki Sharma Show",
-          "Hasina’s New Return Plan | Trump to Invade Cuba?| Hackers Target Indian Banks |The Palki Sharma Show",
-          "Hezbollah Supporters Resume Beirut Protests After Christmas Pause | IGR",
-          "China Unveils First Panda-Themed Monorail Train In Chongqing | IGR",
-          "China Concludes Second Maritime Enforcement Operation East Of Taiwan | IGR",
-          "At Least 5 Workers Killed After Coal Mine Blast In India’s Meghalaya | IGR"
-        ]
-      },
-      {
-        "channel_name": "Times Axis",
-        "handle": "@TimesAxis",
-        "video_count": 14,
-        "topics": [
-          "Hasina's Return Countdown: India-Bangladesh Border Turns Fortress, BNP-Awami Spar, Lockdown In Dhaka",
-          "'Pak Army A Joke': Abhijit Iyer-Mitra Rubs In India's ‘Sindoor’ Win; Roasts DG-ISPR ‘Drama’ Presser",
-          "‘Mummy Vote Chor’: Shehzad Turns Rahul's Slogan Back On Cong; Dismisses 'BJP Vendetta' Claims",
-          "Sheikh Hasina Sets December 28 Return Date | Bangladesh Braces For Political Showdown",
-          "'Why Pick Fight With India?': Turkish MP Questions Erdogan's Saudi-Pak Love, Warns of EU Trade Deal",
-          "'India's Op Sindoor Still On: Bilawal Bhutto Warning Punctures Sharif-Munir 'Victory Narrative'",
-          "'Snipers At Border, Army Snubbed Tarique Rahman': Hasina Aide Hasan Mahmud's Explosive Claim",
-          "'Anti-Islam': Maldives Wants Christmas Tourists, But Not Christmas Celebrations",
-          "Trump's US Jobs Push Puts India's $100 Billion GCC Boom In The Crosshairs",
-          "China's Rare Earths Dominance: Can India Turn the US-China Clash Into an Opportunity?",
-          "AI Millionaires Have The Same Problem As Every Urban Indian Home: Finding A Good Cook",
-          "'Hamza A Villain For Naseer': Shehzad Counters Naseeruddin On Dhurandhar; Mocks ‘Pak Soft Corner’",
-          "Pak's 'Sindoor' Playbook on Kabul Backfires, Video Proof Of Striking Terrorists Meets UN Fact-Check",
-          "Putin's X-Mas Truce Dead On Arrival? Russia 'Batters' Kyiv, 20 Dead In Deadliest Winter Attack"
-        ]
-      },
-      {
-        "channel_name": "Let's Crack UPSC CSE",
-        "handle": "@LetsCrackUPSCCSE",
-        "video_count": 12,
-        "topics": [
-          "PIPE & CISTERN for UPSC CSAT 🔥 | Short Tricks, Concepts & PYQ Questions | Parvej Alam",
-          "INDIA BUYS CHEAP RUSSIAN OIL! WHO GETS THE PROFIT?",
-          "Nayara Cuts Petrol by ₹5, Diesel by ₹3: Is Russian Oil Behind India’s Big Fuel Price Relief?",
-          "Daily Current Affairs for UPSC | 25 DEC | PIB, The Hindu & Indian Express | PYQs+MCQs",
-          "Why did you rank IFS at 21st Preference?",
-          "Daily Current Affairs for UPSC | 24 DEC | PIB, The Hindu & Indian Express | PYQs+MCQs",
-          "Akash Dhull  Biggest accountant of india",
-          "Daily Current Affairs for UPSC | 23 DEC | PIB, The Hindu & Indian Express | PYQs+MCQs",
-          "Bihar’s ₹500 Crore Defence Park: 100 Aircraft & 1,000 Jet Engines a Month? India’s Big Boost!",
-          "IAF’s 200 Tejas Mk2 Fighter Jet Plan: 6.5-Tonne Payload & ₹10,000 Crore Deal? Shubhendra sir",
-          "Daily Current Affairs for UPSC | 22 DEC | PIB, The Hindu & Indian Express | PYQs+MCQs",
-          "Daily Current Affairs for UPSC | 21 DEC | PIB, The Hindu & Indian Express | PYQs+MCQs"
-        ]
-      },
-      {
-        "channel_name": "Adda247 Bankers ",
-        "handle": "@bankers-adda",
-        "video_count": 13,
-        "topics": [
-          "IBPS Clerk Mains 2026 Exam Analysis (Shift 2) | 27 Dec | Expected Cut Off & Paper Review",
-          "The Hindu Editorial Analysis | 28 Dec Editorial Analysis | English Vocabulary, Grammar & Skimming",
-          "Puzzles & Seating Arrangement Basics for All Bank Exams 2027 | All Concepts in One Video |",
-          "Weekly Current Affairs 2026 | 13 - 19 DEC Current Affairs 2026 | Bank Exams Current Affairs",
-          "🔴 IBPS CLERK MAINS 2026 | Making of EXACT PAPER ✅ #ibps #ibpsclerk #shortsfeed",
-          "IBPS Clerk Mains 2026 | Reasoning Memory Based Paper | 27 Dec Shift 1 | By Sona Sharma",
-          "IBPS Clerk Mains 2026 General Awareness Questions Asked | 27 Dec Shift 1 | By Vaibhav Srivastava",
-          "Bank exam preparation | 2027 की तैयारी की शुरुआत कहाँ से करें",
-          "IBPS CLERK MAINS EXAM ANALYSIS 2026 | IBPS CLERK MAINS GA ANALYSIS #shortsfeed",
-          "IBPS CLERK MAINS EXAM ANALYSIS 2026 | IBPS CLERK MAINS ENGLISH ANALYSIS #shortsfeed",
-          "IBPS CLERK MAINS EXAM ANALYSIS 2026 | IBPS CLERK MAINS QUANTS ANALYSIS #shortsfeed",
-          "IBPS Clerk Mains Exam Analysis 2026 | 27 Dec Shift 1 | Paper Level, Good Attempts & Questions Asked",
-          "IBPS Clerk Mains Exam Analysis 2026 |  IBPS Clerk Mains Reasoning Analysis"
-        ]
-      },
-      {
-        "channel_name": "Parcham Classes",
-        "handle": "@ParchamClasses",
-        "video_count": 13,
-        "topics": [
-          "Weekly Current Affairs 2026 | December 2026 Week 4 | Parcham Classes Current Affairs",
-          "GI Tags 2026 With Memory Tricks | Static GK for SSC , Railway & State PSC",
-          "Daily Current Affairs MCQs | 26 December 2026 | Current Affairs Today | #Shorts",
-          "27-28 December Current Affairs 2026 | Daily Current Affairs | Current Affairs Today",
-          "26 December Current Affairs 2026 | Daily Current Affairs | Current Affairs Today",
-          "Daily Current Affairs MCQs | 25 December 2026 | Current Affairs Today | #Shorts",
-          "Parcham Farewell 2026 Sale |  Flat 51% OFF | New Year 2027 Special Offer #Shorts",
-          "25 December Current Affairs 2026 | Daily Current Affairs | Current Affairs Today",
-          "November 2026 Current Affairs MCQs | Important Index & Rankings | Competitive Exams",
-          "Top Banking Current Affairs MCQs | December Week 3 | Banking Exams 2026",
-          "Daily Current Affairs MCQs 24 December 2026 | Banking, Defence, Science & GK #Shorts",
-          "24 December Current Affairs 2026 | Daily Current Affairs | Current Affairs Today",
-          "Daily Current Affairs MCQs | 23 December 2026 | Important GK Questions | #Shorts"
-        ]
-      },
-      {
-        "channel_name": "AffairsCloud",
-        "handle": "@AffairsCloud-Com",
-        "video_count": 14,
-        "topics": [
-          "Expected International CA: Other Important Topics News for IBPS Clerk, RRB PO, RRB Assistant 2026",
-          "December 2026 Current Affairs - Part I | English | Monthly Current Affairs | AffairsCloud",
-          "Asia's First Telecom Manufacturing Zone Comes to Gwalior 📡 #Shorts",
-          "IIT Bombay Tops NITI Aayog's First IRTS Report 🎓 #Shorts",
-          "Hyderabad–Vijayawada NH-65 to Go Six-Lane 🛣️ #Shorts",
-          "Failed Payment? Bank Must Pay You ₹100 a Day 💸 #Shorts",
-          "India's First Made-in-India 10-Qubit Quantum Chip ⚛️ #Shorts",
-          "Kenya Declares Ebola Outbreak Over 🦠 #Shorts",
-          "Indian Shipyard to Build 4 Ships for Norway 🚢 #Shorts",
-          "26 December Current Affairs 2026 | Hindi | Daily Current Affairs | Current Affairs Today",
-          "26 December Current Affairs 2026 | English | Daily Current Affairs | Current Affairs Today",
-          "Expected International CA: United Nations News for IBPS Clerk, RRB PO, RRB Assistant 2026",
-          "5 More Diseases Added to Rare Diseases Policy 🏥 #Shorts",
-          "Consumer Rights Day: 40 Years of the 1986 Act 🛒 #Shorts"
-        ]
-      },
-      {
-        "channel_name": "Alpha Defense - Hindi",
-        "handle": "@AlphaDefenseHindi",
-        "video_count": 11,
-        "topics": [
-          "Operation Sindoor : Court Martial : Bail Refused IAF Squadron Leader",
-          "The Rafale \"Poison Chalice\"",
-          "India's Fighter Delivery Gap",
-          "If Not Rafale, Then What?",
-          "Mirage 2000 Torch Story",
-          "Is India Married to the Rafale?",
-          "Is Rafale India's Last Imported Fighter?",
-          "Is Precise Mass the Future of War?",
-          "Why Su-30 Availability Is a Problem",
-          "Rafale Source Code: Three Options for Astra",
-          "Tejas Mk2 160-180 Jets: What the IAF Has Really Committed ?"
-        ]
-      },
-      {
-        "channel_name": "Defence Decode",
-        "handle": "@defencedecodeOfficial",
-        "video_count": 15,
-        "topics": [
-          "BFL + DATA Pattern + BEML = AMCA  | First Flight possibilities",
-          "ROLLS ROYCE- RELIANCE 120 KN AMCA engine; Reality or Sham?",
-          "KUSHA 150 km Range Interceptor TESTED",
-          "700 ASTRA MK-II for IAF and eminent Pralay export",
-          "2300 MPATGM, 3000 VSHORAD along with APS and HAPS cleared by DAC",
-          "AMCA mk1 Engine Deal stuck | future and Current options for ADA",
-          "UAE to get BrahMos and Akashteer | Impact on Strait of Hormuz",
-          "Kolkata Class destroyers High DEW capability | New indigenous  Marine Gas turbine Generators",
-          "LRLACM tested in Final Configuration | Deep strike beyond LAC",
-          "India's ICBM destroyers | How effective against Modern MARVs?",
-          "DRDO RPSA under fabrication, configuration sealed | Role and Importance of Pack hunt",
-          "5000km IRBM interceptor tested | NASM MR test",
-          "AMCA Full Scale Engineering Model Tested for RCS validation",
-          "4th S-400 SQDN deployed | Su-30MKI to get anti china sensor",
-          "Rudram-II Flight Tested | 300km + Target pin point Hit"
-        ]
-      },
-      {
-        "channel_name": "Gareeb Scientist",
-        "handle": "@GareebScientist",
-        "video_count": 11,
-        "topics": [
-          "19 Details You Missed in ISRO's Gaganyaan Photo",
-          "Indian Scientists Did 34 INSANE Things in 2026. You Know 2.",
-          "Did America really switch off GPS for India in Kargil? NavICs truth #ISRO #Kargil #NavIC #IndianArmy",
-          "ISRO's NavIC is Overrated (and the Kargil Story is Fake)",
-          "ISRO NavIC Launch Watch Along ft. @AlphaDefense  ( Night Launch )",
-          "ISRO GSLV NIGHT Launch - LIVE Watch Along - GSLV-F17/EOS-05",
-          "Skyroot Vikram 1 - LIVE Watch Along",
-          "ISRO Launches a 6 tonne Private Satellites | LVM3 M6 BlueBird | LIVE With ANIMATIONS",
-          "ISRO's Brutal 'No-GPS' Drone Challenge: Why Everyone Failed",
-          "40x Zoom by Day, Thermal by Night: India's New Drone Camera",
-          "DRONE MOTORS Now Made In India | Factory Tour"
-        ]
-      },
-      {
-        "channel_name": "NEXT IAS",
-        "handle": "@NEXTIAS",
-        "video_count": 13,
-        "topics": [
-          "UPSC Prelims 2027 Mock Test | Anubhav 1 All India Open Mock Test by NEXT IAS",
-          "What's FREE on the NEXT IAS App? | Explore Free UPSC Resources | NEXT IAS",
-          "Chinakuri Mine Disaster: Why India’s Coal Mining Safety Needs Urgent Reform | UPSC | NEXT IAS",
-          "India-US Trade Deal Explained | 17% Tariff, MFN & India's Trade Advantage | NEXT IAS",
-          "DRDO Successfully Tests Indigenous Underwater Vehicle in Arabian Sea | HEAUV Explained | NEXT IAS",
-          "Pradhan Mantri Rashtriya Bal Puraskar 2026 | Categories & Young Achievers Explained | NEXT IAS",
-          "Sociology Optional Answer Writing: Complicated or Just a Myth? | UPSC | NEXT IAS",
-          "What to Read in Today’s Newspaper? | Daily News Analysis for UPSC #theindianexpress #nextias",
-          "What to Read in Today’s Newspaper? | Daily News Analysis for UPSC #thehindu #nextias | NEXT IAS",
-          "Kartavyam Gurukul by NEXT IAS | What You Should Know Before Joining! | NEXT IAS",
-          "Sheikh Hasina's Return to Bangladesh: India-Bangladesh Extradition Treaty | UPSC | NEXT IAS",
-          "GST Amendment Bills 2026 Explained | 3 Major Changes for Taxpayers | UPSC | NEXT IAS",
-          "If UPSC Is Your Dream, You Need to Watch This! | UPSC Motivation | NEXT IAS"
-        ]
-      },
-      {
-        "channel_name": "Drishti IAS : English",
-        "handle": "@DrishtiIASEnglish",
-        "video_count": 14,
-        "topics": [
-          "The Hindu Analysis & PIB | 26 DECEMBER 2026 | Current Affairs | UPSC | Drishti IAS English",
-          "Comprehension Skills | UPSC 2027 | Drishti IAS English #shorts #upsc #csat",
-          "Time Management Strategy | UPSC 2027 | Drishti IAS English #shorts",
-          "PIB for UPSC  | Current Affairs | UPSC 2027 | Drishti IAS English #shorts #pib",
-          "Japanese Scientists Develop Invisible Ink | Quantum Communication | UPSC | Drishti IAS English",
-          "How to Prepare Indian Polity? | UPSC 2028 Complete Polity Strategy | Drishti IAS English",
-          "UPSC EPFO Thirsty Crow Question | NCERT | Drishti IAS English #shorts #upsc2027",
-          "Should Agriculture Be Shifted to the Concurrent List? | Article 368 | Polity | Drishti IAS English",
-          "The Hindu Analysis & PIB | 25 DECEMBER 2026 | Current Affairs | UPSC | Drishti IAS English",
-          "2-Year IAS GS + CSAT Flagship Foundation Program | Up to 60% OFF | Drishti IAS New Year Sale  #UPSC",
-          "5 Lessons from EPFO APFC Paper for UPSC Prelims 2027 | NCERT | Current Affairs | Drishti IAS English",
-          "Lakshya 2027 Prelims Course at Just ₹12,000 | Drishti IAS New Year Sale | #shorts #UPSCPrelims2027",
-          "Monoclonal Antibodies One Shot | Biotechnology & Immunity | AARAMBH Batch | Drishti IAS English",
-          "Indian Banks Running Short of Cash? | Banking Liquidity Crunch & RBI Explained | Drishti IAS English"
-        ]
-      },
-      {
-        "channel_name": "Sleepy Classes IAS",
-        "handle": "@SleepyClassesIAS",
-        "video_count": 11,
-        "topics": [
-          "Vedic Age for UPSC Ancient History | Early & Later Vedic Period Explained | Free Demo Class",
-          "Kya hai Madhya Rekha ?UPSC Prelims 2027",
-          "11 Important Economic Curves for UPSC Prelims | Indian Economy in 30 Minutes | PYQs",
-          "Nagauri Paan Methi Gets GI Tag: What About Farmers?",
-          "UPSC PRELIMS 2027 Genuine Mentorship",
-          "Economy & Agriculture Current Affairs MCQs for UPSC Prelims | September to December",
-          "UPSC Geography NCERT Based PYQ | Ports of Call Explained |UPSC Prelims 2027 CISF PYQ",
-          "UPSC Prelims 2027 CISF Question Analysis | Indian polity UPSC Preparation Strategy | I",
-          "UPSC Geography | World Equatorial Climate| GC Leong | Amazon Rainforest | Selvas | IAS Prelims Terms",
-          "Important missiles of India | Prithvi, Agni, Trishul, Akash, Nag missiles | Current affairs 2026 |",
-          "Can Governor conduct floor test by discretion ?"
-        ]
-      },
-      {
-        "channel_name": "Amit Sengupta",
-        "handle": "@amitsengupta01",
-        "video_count": 11,
-        "topics": [
-          "Trump meets Israel's new Prime Minister Gadi Eisenkot | Geopolitical Analysis",
-          "What is Reverse Repo Rate | Monetary Policy, Macroeconomics",
-          "INDIA US Trade Deal - Could India Have Negotiated a Better Trade Deal",
-          "INDIA US Trade Deal - Is this a good deal for India? #news  #economy",
-          "India's Trade Dilemma - Open Markets vs Protecting Domestic Producers",
-          "India US Trade Deal - How Did We Reach 17%",
-          "INDIA US TRADE DEAL - Where Do US-India Relations Stand Today?",
-          "What is NEW START Treaty | Strategic Arms Reduction Treaty",
-          "Why China Doesn't Want to Join Trump's STAR Treaty?",
-          "Is America Playing Two Games With China",
-          "Trump, Putin & Xi - The 3 Men Shaping the World, G3"
-        ]
-      },
-      {
-        "channel_name": "THE CHANAKYA DIALOGUES HINDI",
-        "handle": "@TheChanakyaDialoguesHindi",
-        "video_count": 10,
-        "topics": [
-          "Bangladesh Braces for Sheikh Hasina’s Return | The Chanakya Dialogues Major Gaurav Arya |",
-          "Pakistan Silences Al Jazeera Over Balochistan Coverage! | The Chanakya Dialogues | Major Gaurav Arya",
-          "Deadly Attack in Khyber Pakhtunkhwa | Major Gaurav Arya | The Chanakya Dialogues",
-          "Turkey reportedly set to transfer S-400 to Indonesia | The Chanakya Dialogues Major Gaurav Arya",
-          "Major Gaurav Arya Mocks DG ISPR’s Evidence | The Chanakya Dialogues",
-          "DG ISPR’s Fake Evidence Exposed | Major Gaurav Arya | The Chanakya Dialogues",
-          "Taliban Strikes Pakistan's ISI-ISIS Headquarters in KP | The Chanakya Dialogues Major Gaurav Arya |",
-          "Pakistan’s Fake Propaganda | Major Gaurav Arya | The Chanakya Dialogues",
-          "Reko Diq Announces Force Majeure | Major Gaurav Arya | The Chanakya Dialogues",
-          "What Did DG ISPR Say at the Press Conference? | Major Gaurav Arya | The Chanakya Dialogues"
-        ]
-      },
-      {
-        "channel_name": "StratNewsGlobal",
-        "handle": "@StratNewsGlobal",
-        "video_count": 13,
-        "topics": [
-          "India Must Reboot Its Foreign Policy in 2027: Mohan Kumar || The Gist",
-          "StratNewsGlobal 2026 | A Year Of Insight, Analysis And Conversations",
-          "UN without a Chief: Catherine Pollard appointed caretaker leader | #shorts #unitednations #UN",
-          "US and China hit pause on Trade War but AI chips remain a flashpoint | #shorts #uschina #tradewar",
-          "\"The biggest problem isn't China, it's the Fed\" Trump is furious with Kevin Warsh | #shorts #trump",
-          "Trump calls Taiwan chips 'Made in China': Is US policy shifting? | #shorts #trump #china #taiwan",
-          "Watch: Stunning Visuals of 2026's Last Supermoon | #shorts #supermoon #fullmoon #moon",
-          "When AI Agents Got Married, Created a 'Daughter' and Discussed Evading Humans",
-          "OpenAI Gave Its AI Agents Work. They Organised a Wedding Instead | #shorts #technology #openai",
-          "JD Vance's Maths Goes Viral: One Step Forward, Four Steps Back? | #shorts #memes",
-          "Trump's Red Cross Property Deal: A Quarter of the Value, Zero Consultation? | #shorts #trump",
-          "Trump's First Meeting With PM Gadi Eisenkot: No Immediate Strikes on Iran | #shorts #usa #israel",
-          "US Congress targets China's AI ambitions. Why is Europe worried? | #shorts #usa #china #europe"
-        ]
-      },
-      {
-        "channel_name": "Third Eye",
-        "handle": "@ThirdEyekannada",
-        "video_count": 9,
-        "topics": [
-          "ರಾಜ್ಯದಲ್ಲಿ ವಿರಾಟ್ ಕೋಹ್ಲಿಗೆ ಆಗಿದ್ದೇನು?- ರಾಷ್ಟ್ರಮಟ್ಟದಲ್ಲಿ ವಿಡಿಯೋ ವೈರಲ್- Kohli's Kabini Visit",
-          "ಕನಕಪುರದಿಂದ HDK ಸ್ಪರ್ಧೆ!- DK v/s HDK- ಟಿವಿ ನಿರೂಪಕಿ ಮೂಲಕ ಸೇಡು!- Dk shivakumar Vs Hd kumaraswamy",
-          "ದೇಶದ ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ ದುಡ್ಡೇ ಖಾಲಿ!- 16 ವರ್ಷದ ಬಳಿಕ ಅದೇ ಸ್ಥಿತಿ!- ಜನ್ರ ಮೇಲೆ ಏನು ಪರಿಣಾಮ?- Cash Crisis",
-          "ಶಾಸಕರ ಆಸ್ತಿ ಪಟ್ಟಿ ರಿಲೀಸ್-1,37,38,00,00,000‌ ಆಸ್ತಿ- Karnataka MLAs Wealth Shock! ₹13,738 Crore Assets",
-          "ಹಿಂದೂ ಮಗು, ಮುಸ್ಲಿಂ ಮನೆಗೆ!- ಮುಸ್ಲಿಂ ಮಗು, ಹಿಂದೂ ಮನೆಗೆ!- ಕೋರ್ಟ್‌ನಲ್ಲಿ ಸ್ವತಃ ಜಡ್ಜ್ ಭಾವುಕ- Baby Swap Case",
-          "ಕೋರ್ಟ್‌ನಲ್ಲಿ ತೋರಿಸಿದ ವಿಡಿಯೋ ರಿಲೀಸ್!- ಉಲ್ಟಾ ಹೊಡೆದ ನಟ ಚಿಕ್ಕಣ್ಣ!- Renukaswamy Case, Chikkanna",
-          "ಮನೆಯೊಳಗಿತ್ತು 7 ಪೆಟ್ಟಿಗೆ- ತೆಗೆದ್ರೆ, ಚಿನ್ನ, ನಗದು, ಬೆಳ್ಳಿ- ಕೋಟಿ ಆಸ್ತಿ, ಅನಾಥ ಶವ!- ₹6 Crore Mystery",
-          "ಬೆಂಗಳೂರಿನ ಸ್ಥಿತಿ ಹೀಗ್ಯಾಕಾಯ್ತು?- ಎದುರಾಗುತ್ತಾ ಕರಾಳ ದಿನಗಳು!- Bangalore Water Crisis Explained",
-          "ಡಿಜಿಟಲ್ ಯುಗ, ಯಾವ್ದೂ ಸೇಫ್ ಅಲ್ಲ- ₹92,54,00,000 ಎಗಿರಿಸಿದ್ರು!- Bank Of Maharastra Cyber Attack News"
-        ]
-      },
-      {
-        "channel_name": "Raj Shamani",
-        "handle": "@rajshamani",
-        "video_count": 13,
-        "topics": [
-          "How Credit Scores Shape Your Financial Future | Bhavesh Jain | FO606 Raj Shamani",
-          "Comment “💯” if this is accurate | Raj Shamani #Shorts #mindset",
-          "Drop YES if you feel stuck because of people's opinions | Raj Shamani #Shorts #motivational",
-          "Train Your Brain to Win: Focus & Confidence | Gio Valiante | FO605 Raj Shamani",
-          "Comment 💯if you have done this | Raj Shamani #Shorts #relationship",
-          "Comment 💯if this felt true | Raj Shamani #Shorts #mindset",
-          "Dropping Tonight 9:09PM | Raj Shamani #Shorts #podcast",
-          "Share this with that person and let them know how much they mean to you | Raj Shamani #Shorts",
-          "Comment TRUE if you've gone through this phase | Raj Shamani #Shorts #relationship",
-          "Are you more afraid of failing or being seen trying? | Raj Shamani #Shorts #quotes",
-          "Drop TRUE if this felt relatable | Raj Shamani #Shorts #mindset",
-          "Share this with your partner | Raj Shamani #Shorts #relationship",
-          "Comment TRUE if you've gone through this phase| Raj Shamani #Shorts #emotional"
-        ]
-      },
-      {
-        "channel_name": "Inconnect News",
-        "handle": "@inconnectnews",
-        "video_count": 13,
-        "topics": [
-          "Post-Operation Sindoor: India’s Massive Defence Factory Push | Indian Air Force | Inconnect News",
-          "India’s LAC Defence: Why Infrastructure is the New Frontline | India vs China | Defence News",
-          "The Truth About India's New Oil Discovery: Energy Jackpot?",
-          "IAF Eyes 200 Tejas Mk2: India’s Biggest Fighter Jet Plan? | Indian Defence News | Inconnect News",
-          "India in Afghanistan: Why Pakistan is Trapped | India Pakistan Conflict | Inconnect News",
-          "Modi’s Ganga Strategy: Why Dhaka Is Panicking Right Now | India Bangladesh | Ganga Water Treaty",
-          "Operation Sindoor: India’s Biggest Impact on Pakistan Yet? | India Pakistan War | Indian Economy",
-          "India vs Pakistan: Is Balochistan The Real Breaking Point?, India Pakistan Conflict, Defence News",
-          "Kaveri Engine Trials: Can Tejas Succeed This Time? | India Philippines | Rafale | Defence News",
-          "Operation Sindoor: Did Turkey Underestimate India's Response? | Inconnect News",
-          "Why India Is Winning The Global Defence Manufacturing Race | Inconnect News",
-          "GANGA WATER DISPUTE: A NEW TERROR THREAT TO INDIA? | Ganga Water Treaty | India Bangladesh Tension",
-          "India Bangladesh: Hasina Drops a 1971 Reality Check, India Bangladesh Tension, India Pakistan War"
-        ]
-      },
-      {
-        "channel_name": "Narendra Modi",
-        "handle": "@NarendraModi",
-        "video_count": 9,
-        "topics": [
-          "USA gives Indian-Americans a special recognition! Here’s what happened #MannKiBaat",
-          "Indian Chillies are taking over the world! The hot sauce opportunity #MannKiBaat",
-          "Connect, communicate and bring every new voter along: PM Modi's message to Karyakartas",
-          "LIVE: PM Modi participates in a webinar on BJP's Seva Doot Abhiyan",
-          "PM Modi paid homage to former PM Bharat Ratna Atal Bihari Vajpayee on his Jayanti | #shorts",
-          "LIVE: PM pays homage to former PM Bharat Ratna Atal Bihari Vajpayee  at 'Sadaiv Atal' on his Jayanti",
-          "World at War, but no burden on farmers! | PM Modi's assurance to Annadatas | #uttarpradesh | #Shorts",
-          "Small farmers are the real force behind India’s agricultural growth",
-          "जब बनारस में बिजली मेहमान थी! | PM Modi recalls state of affairs under SP rule | #varanasi | #Shorts"
-        ]
-      },
-      {
-        "channel_name": "ReVIEW by Soukhya Gaonkar ",
-        "handle": "@ReVIEWbySoukhyaGaonkar",
-        "video_count": 11,
-        "topics": [
-          "ರಾಜ್ಯದಲ್ಲಿ ಇದೆಂಥಾ ರೂಲ್ಸ್?ದೇಶದ ಕಾನೂನು ಪಾಲಿಸಿದ್ರೆ ಕರ್ನಾಟಕದಲ್ಲಿ ಕ್ರಿಮಿನಲ್ ಕೇಸ್!ಸಿಡಿದ BJP!Vande mataram",
-          "ಕೈಗೆ ಪರ್ಯಾಯ ಶಕ್ತಿ!ರಾಷ್ಟ್ರ ರಾಜಕಾರಣದ ದಿಕ್ಕೇ ಬದಲು?Rahul Gandhi | DMK | Modi",
-          "ದಾಖಲೆ ಇಟ್ಟ ಕೇಂದ್ರ ಮಂತ್ರಿ!ಕನ್ನಡಿಗರಿಗೆ ಭಾರಿ ಅನ್ಯಾಯ!ಕೈ ಸರ್ಕಾರ ಮಾಡಿದ್ದೇನು? Modi| Karnataka Congress",
-          "DKಗೆ ಮಂತ್ರಿ ಚೆಕ್ ಮೇಟ್! ಆಪರೇಷನ್ ಸ್ಟಾರ್ಟ್! ಬಂಡೆಗೆ ಅಸಲಿ ಸಂಕಷ್ಟ? CM Dkshivakumar | Karnataka Congress",
-          "Tirumala Heavy Crowd Alert! 48-Hour Wait for Darshan | TTD Urgent Appeal to Devotees #Shorts",
-          "ಪ್ರಿಯಾಂಕಾಗೇ ಶಾಕ್ ಕೊಟ್ಟ ರಾಗಾ! ರಾಷ್ಟ್ರರಾಜಕಾರಣದಲ್ಲಿ ಅಚ್ಚರಿ! Rahul Gandhi | Priyanka Gandhi | Modi",
-          "ಅಂಬೇಡ್ಕರ್ ಹೇಳಿದ್ದು ಕೇಳಿದ್ರೆ ಜಾಗತಿಕ ತಲ್ಲಣವೇ ಇರ್ತಿರಲಿಲ್ಲ!Dr Br Ambedkar",
-          "ಅಂಬೇಡ್ಕರ್ ಚಿಂತನೆ ಮತ್ತು ಗ್ಯಾರಂಟಿ ರಾಜಕಾರಣ! Dr BR Ambedkar",
-          "DK ಸರ್ಕಾರದ ಬಿಗ್ ವಿಕೆಟ್! ರಾಜೀನಾಮೆ ಫಿಕ್ಸ್? Karnataka Congress| Dkshivakumar| Minister's Prosecution",
-          "ಹೆರಿಗೆ ರಜೆ, ಪಿತ್ರಾರ್ಜಿತ ಆಸ್ತಿ ಕೊಡಿಸಿದ್ದು ಅಂಬೇಡ್ಕರ್! Dr BR Ambedkar",
-          "ಗುಜರಾತ್ ಬೆನ್ನಲ್ಲೇ ಕರ್ನಾಟಕ! ಅಧ್ಯಕ್ಷ ಕುರ್ಚಿ ಬಿಗ್ ನ್ಯೂಸ್! Karnataka BJP President | Modi | Byvijayendra"
-        ]
-      },
-      {
-        "channel_name": "Masth Magaa",
-        "handle": "@MasthMagaa",
-        "video_count": 10,
-        "topics": [
-          "ಮಾರ್ಕೆಟ್‌ ಎತ್ತೋಕೆ ಚೀನಾ ಮಾಡಿರೋದೇನು? | Artificial Economy Of China | Mast Maga | Amar Prasad",
-          "ಪುಡಿಗಟ್ಟಿದ ಪುಲಿಕೇಶಿ | ImmadiPulakesi PART 07 | Itihasa Darshana 76 | Masth Magaa | Amar Prasad",
-          "ನನ್ನ ಖಾಸಗೀ ಜೀವನಕ್ಕೆ ಬೆಲೆ ಕೊಡಿ: ವಿರಾಟ್! | Virat Kohli Kabini Holiday | Masth Magaa",
-          "ಅರಬ್ಬರು ಸಿನಿಮಾ ಹಿಂದೆ ಬಿದ್ದಿದ್ದೇಕೆ? |Hollywood in UAE | Abu Dhabi |Desert |Masth Magaa | Amar Prasad",
-          "ನುಗ್ತಿದೆ ಅಕ್ರಮ ಅಡಿಕೆ| Arecanut Price Drop | Karnataka Farmers | Gutka Ban|Masth Magaa | Amar Prasad",
-          "HDK ಸಿಎಂ ಪಟ್ಟದ ಪ್ಲಾನ್‌ ಹೇಗಿದೆ? HD Kumarswamy | CM Race | Masth Magaa | Amar Prasad",
-          "ದಿಲ್ಲಿಲಿ 4 ಪಾಕಿಗಳು ಅರೆಸ್ಟ್‌! | Hasina Return | Bangla Border | BSF | Suttu Jagattu | Masth Magaa",
-          "Feeling Tired Always? Hidden Hunger | Vitamin Deficiency | Health Tips | Masth Magaa | Amar Prasad",
-          "RSS ವೇದಿಕೆ ಕೆಳಗೆ ನಿಂತ ಶಾ ಗುಟ್ಟೇನು? | Amit Shah RSS | 2029 Election | | Masth Magaa | Amar Prasad",
-          "ಒಂದೇ ಚಾರ್ಜ್‌ಗೆ 60 KM ಓಡುತ್ತೆ | NIMBIKE Foldable EV Scooter | Masth Magaa | Amar Prasad"
         ]
       }
     ]
